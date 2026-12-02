@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quadruped · Truyền động chân</title>
+  <style>
+    :root { color-scheme: dark; font-family: "Segoe UI", sans-serif; background: #12171e; color: #e5ebef; }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    main { display: grid; grid-template-columns: minmax(250px, 300px) 1fr; min-height: 100dvh; }
+    aside { display: flex; flex-direction: column; gap: 1.35rem; padding: 2rem 1.35rem; background: #181f27; border-right: 1px solid #2c3945; }
+    h1 { margin: 0; font-size: 1.55rem; letter-spacing: -.035em; }
+    fieldset { margin: 0; padding: 0; border: 0; display: grid; gap: 1.4rem; }
+    label { display: grid; gap: .55rem; }
+    label span { display: flex; justify-content: space-between; align-items: baseline; }
+    output { color: #f0bc79; font-variant-numeric: tabular-nums; }
+    select, button { font: inherit; min-height: 2.6rem; background: #242f39; border: 1px solid #3d4b59; border-radius: .4rem; color: inherit; padding: .5rem .65rem; }
+    select { width: 100%; }
+    button { cursor: pointer; }
+    select:focus-visible, button:focus-visible, input:focus-visible { outline: 2px solid #ffc27d; outline-offset: 3px; }
+    input[type="range"] { width: 100%; margin: 0; accent-color: #e6a652; }
+    #stage { position: relative; min-height: 360px; }
+    canvas { display: block; position: absolute; inset: 0; width: 100%; height: 100%; }
+    #status { margin: 0; color: #aeb9c4; font-size: .9rem; }
+    @media (max-width: 680px) {
+      main { grid-template-columns: 1fr; grid-template-rows: minmax(350px, 58dvh) auto; }
+      #stage { grid-row: 1; }
+      aside { grid-row: 2; border-right: none; border-top: 1px solid #2c3945; padding: 1.25rem; }
+    }
+  </style>
+  <script type="importmap">{
+    "imports": {
+      "three": "/vendor/three/build/three.module.js",
+      "three/addons/": "/vendor/three/examples/jsm/",
+      "three/examples/jsm/": "/vendor/three/examples/jsm/",
+      "urdf-loader": "/vendor/urdf-loader/src/URDFLoader.js",
+      "quadruped-solver": "/solve_linkage.mjs"
+    }
+  }</script>
+</head>
+<body>
+  <main>
+    <aside>
+      <h1>Truyền động chân</h1>
+      <label>Chân
+        <select id="leg">
+          <option value="RF">Trước phải</option>
+          <option value="LF">Trước trái</option>
+          <option value="RB">Sau phải</option>
+          <option value="LB">Sau trái</option>
+        </select>
+      </label>
+      <fieldset id="joints" disabled>
+        <label><span>Hông <output>0.0°</output></span><input type="range" step="0.1" data-joint="1"></label>
+        <label><span>Đùi <output>0.0°</output></span><input type="range" step="0.1" data-joint="2"></label>
+        <label><span>Servo gối <output>0.0°</output></span><input type="range" step="0.1" data-joint="3"></label>
+        <button type="button" id="reset">Đặt tất cả khớp về 0°</button>
+      </fieldset>
+      <p id="status" role="status">Đang tải mô hình 3D…</p>
+    </aside>
+    <section id="stage" aria-label="Mô hình robot 3D. Kéo để xoay, cuộn để thu phóng."></section>
+  </main>
+  <script type="application/json" id="offline-model"></script>
+  <script type="module">
+    import * as THREE from "three";
+    import { OrbitControls } from "three/addons/controls/OrbitControls.js";
+    import { STLLoader } from "three/addons/loaders/STLLoader.js";
+    import URDFLoader from "urdf-loader";
+    import { solveLinkage } from "quadruped-solver";
+
+    const stage = document.querySelector("#stage");
+    const status = document.querySelector("#status");
+    const fieldset = document.querySelector("#joints");
+    const leg = document.querySelector("#leg");
+    const sliders = [...fieldset.querySelectorAll("input[type=range]")];
+
+    async function fetchJSON(url) {
+      const response = await fetch(url);
+      const data = await response.json();
+      if (!response.ok) throw new Error(data.error ?? response.statusText);
+      return data;
+    }
+
+    async function loadRobot(offline) {
+      const manager = new THREE.LoadingManager();
+      const loader = new URDFLoader(manager);
+      loader.packages = { URDF_1: "/model" };
+      if (offline) {
+        const stl = new STLLoader();
+        const cache = new Map();
+        loader.loadMeshCb = (path, _manager, material, done) => {
+          const encoded = offline.meshes[path];
+          if (!encoded) throw new Error("Không tìm thấy mesh " + path);
+          if (!cache.has(path)) {
+            const bytes = Uint8Array.from(atob(encoded), character => character.charCodeAt(0));
+            cache.set(path, stl.parse(bytes.buffer));
+          }
+          done(new THREE.Mesh(cache.get(path), material));
+        };
+        const limits = Object.fromEntries(offline.actuators.map(name => [name,
+          offline.bounds[name].map(THREE.MathUtils.radToDeg)]));
+        return [loader.parse(offline.urdf), limits];
+      }
+      const ready = new Promise((resolve, reject) => {
+        manager.onLoad = resolve;
+        manager.onError = file => reject(new Error("Không đọc được " + file));
+      });
+      return Promise.all([loader.loadAsync("/model/urdf/quadruped_cad.urdf"), fetchJSON("/api/limits"), ready]);
+    }
+
+    async function start() {
+      const renderer = new THREE.WebGLRenderer({ antialias: true });
+      renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+      stage.append(renderer.domElement);
+      const scene = new THREE.Scene();
+      scene.background = new THREE.Color(0x202a34);
+      const camera = new THREE.PerspectiveCamera(38, 1, 0.005, 10);
+      camera.up.set(0, 0, 1);
+      camera.position.set(0.54, -0.62, 0.31);
+      const orbit = new OrbitControls(camera, renderer.domElement);
+      orbit.target.set(0, 0, -0.05);
+      orbit.minDistance = 0.09;
+      orbit.maxDistance = 2.5;
+      orbit.enableDamping = true;
+      scene.add(new THREE.HemisphereLight(0xe7f3ff, 0x485768, 2));
+      const key = new THREE.DirectionalLight(0xffe1bc, 2.8);
+      key.position.set(0.4, -0.8, 1);
+      scene.add(key);
+      const fill = new THREE.DirectionalLight(0xb8d8ff, 1.7);
+      fill.position.set(-0.6, 0.8, 0.65);
+      scene.add(fill);
+      const grid = new THREE.GridHelper(1.4, 28, 0x596879, 0x394654);
+      grid.rotation.x = Math.PI / 2;
+      grid.position.z = -0.22;
+      scene.add(grid);
+
+      const resize = () => {
+        const width = stage.clientWidth, height = stage.clientHeight;
+        if (!width || !height) return;
+        renderer.setSize(width, height, false);
+        camera.aspect = width / height;
+        camera.updateProjectionMatrix();
+      };
+      new ResizeObserver(resize).observe(stage);
+      resize();
+      renderer.setAnimationLoop(() => {
+        orbit.update();
+        renderer.render(scene, camera);
+      });
+
+      const embedded = document.querySelector("#offline-model").textContent;
+      const offline = embedded ? JSON.parse(embedded) : null;
+      const [robot, limits] = await loadRobot(offline);
+      scene.add(robot);
+      const sphere = new THREE.Box3().setFromObject(robot).getBoundingSphere(new THREE.Sphere());
+      const vertical = THREE.MathUtils.degToRad(camera.fov) / 2;
+      const horizontal = Math.atan(Math.tan(vertical) * camera.aspect);
+      const distance = 1.08 * sphere.radius / Math.sin(Math.min(vertical, horizontal));
+      const direction = camera.position.clone().sub(orbit.target).normalize();
+      orbit.target.copy(sphere.center);
+      camera.position.copy(orbit.target).addScaledVector(direction, distance);
+      orbit.maxDistance = Math.max(2.5, 2 * distance);
+      orbit.update();
+
+      const commands = Object.fromEntries(Object.keys(limits).map(name => [name, 0]));
+      const jointName = slider => "Joint" + slider.dataset.joint + "_" + leg.value;
+      const showAngle = slider => {
+        const value = Number(slider.value);
+        slider.parentElement.querySelector("output").textContent = value.toFixed(1) + "°";
+      };
+      const loadLeg = () => {
+        for (const slider of sliders) {
+          const name = jointName(slider);
+          const [lower, upper] = limits[name];
+          slider.min = lower.toFixed(3);
+          slider.max = upper.toFixed(3);
+          slider.value = commands[name];
+          showAngle(slider);
+        }
+      };
+      let version = 0;
+      let requestTimer;
+      const renderPose = () => {
+        if (offline) {
+          try {
+            robot.setJointValues(solveLinkage(offline, commands));
+            status.textContent = "";
+          } catch (error) {
+            status.textContent = error.message;
+          }
+          return;
+        }
+        const update = ++version;
+        clearTimeout(requestTimer);
+        requestTimer = setTimeout(async () => {
+          try {
+            const values = await fetchJSON("/api/pose?" + new URLSearchParams(commands));
+            if (update === version) {
+              robot.setJointValues(values);
+              status.textContent = "";
+            }
+          } catch (error) {
+            if (update === version) status.textContent = error.message;
+          }
+        }, 15);
+      };
+      for (const slider of sliders) {
+        slider.addEventListener("input", () => {
+          commands[jointName(slider)] = Number(slider.value);
+          showAngle(slider);
+          renderPose();
+        });
+      }
+      leg.addEventListener("change", loadLeg);
+      document.querySelector("#reset").addEventListener("click", () => {
+        for (const name of Object.keys(commands)) commands[name] = 0;
+        loadLeg();
+        renderPose();
+      });
+      loadLeg();
+      renderPose();
+      fieldset.disabled = false;
+    }
+
+    start().catch(error => {
+      status.textContent = error.message;
+    });
+  </script>
+</body>
+</html>
