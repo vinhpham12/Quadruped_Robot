@@ -1,0 +1,636 @@
+{
+  "parts": [
+    {
+      "part": "torso_bottom",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 174627.9973728185,
+      "bounds_mm": [
+        -125.1,
+        -75.7,
+        -5.82,
+        125.1,
+        75.7,
+        20.6
+      ]
+    },
+    {
+      "part": "torso_top",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 128874.02841307013,
+      "bounds_mm": [
+        -125.1,
+        -73.5,
+        -10.4,
+        125.1,
+        73.5,
+        5.82
+      ]
+    },
+    {
+      "part": "insert_M4x6x6",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 94.24777960769586,
+      "bounds_mm": [
+        -3.0,
+        -3.0,
+        0.0,
+        3.0,
+        3.0,
+        6.0
+      ]
+    },
+    {
+      "part": "frame_screw_M4x10",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 146.06086987004977,
+      "bounds_mm": [
+        -3.5,
+        -3.5,
+        -1.95,
+        3.5,
+        3.5,
+        10.0
+      ]
+    },
+    {
+      "part": "mg996R_user_v2",
+      "valid": true,
+      "solids": 11,
+      "volume_mm3": 31472.673607347308,
+      "bounds_mm": [
+        -10.25,
+        -26.8,
+        -26.86,
+        10.25,
+        32.8,
+        16.9
+      ]
+    },
+    {
+      "part": "servo_metal_horn",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 804.1377635760799,
+      "bounds_mm": [
+        -10.0,
+        -10.0,
+        0.0,
+        10.0,
+        10.0,
+        4.8
+      ]
+    },
+    {
+      "part": "shoulder_horn_attach",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 3718.492837813368,
+      "bounds_mm": [
+        -13.0,
+        -13.0,
+        -0.25,
+        17.0,
+        13.0,
+        8.0
+      ]
+    },
+    {
+      "part": "shoulder_axle_attach",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 5572.010117213374,
+      "bounds_mm": [
+        -8.72,
+        -13.0,
+        -0.0,
+        17.0,
+        13.0,
+        18.25
+      ]
+    },
+    {
+      "part": "thigh_direct_FR",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 48249.54771510952,
+      "bounds_mm": [
+        -24.5,
+        -124.5,
+        -3.48,
+        24.5,
+        10.8,
+        59.8
+      ]
+    },
+    {
+      "part": "thigh_direct_FL",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 48249.547589187096,
+      "bounds_mm": [
+        -24.5,
+        -124.5,
+        -59.8,
+        24.5,
+        10.8,
+        3.48
+      ]
+    },
+    {
+      "part": "thigh_direct_BL",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 48249.547589183654,
+      "bounds_mm": [
+        -24.5,
+        -124.5,
+        -59.8,
+        24.5,
+        10.8,
+        3.48
+      ]
+    },
+    {
+      "part": "thigh_direct_BR",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 48249.547715109504,
+      "bounds_mm": [
+        -24.5,
+        -124.5,
+        -3.48,
+        24.5,
+        10.8,
+        59.8
+      ]
+    },
+    {
+      "part": "leg_bottom_L",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 47225.418541775995,
+      "bounds_mm": [
+        -17.5,
+        -110.0,
+        -10.0,
+        17.5,
+        19.5,
+        39.4
+      ]
+    },
+    {
+      "part": "leg_bottom_R",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 47225.41853741533,
+      "bounds_mm": [
+        -17.5,
+        -110.0,
+        -39.4,
+        17.5,
+        19.5,
+        10.0
+      ]
+    },
+    {
+      "part": "paw",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 11931.80595550291,
+      "bounds_mm": [
+        -18.7,
+        -18.7,
+        -13.22,
+        18.7,
+        4.0,
+        13.22
+      ]
+    },
+    {
+      "part": "SOLID",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 113.76211007708892,
+      "bounds_mm": [
+        -2.75,
+        -2.75,
+        0.0,
+        2.75,
+        2.75,
+        14.0
+      ]
+    },
+    {
+      "part": "servo_horn_screw_M3x4",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 55.31489835494744,
+      "bounds_mm": [
+        -2.75,
+        -2.75,
+        -1.8,
+        2.75,
+        2.75,
+        4.0
+      ]
+    },
+    {
+      "part": "servo_mount_screw_M4x8_low",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 141.28564903659284,
+      "bounds_mm": [
+        -3.5,
+        -3.5,
+        -1.95,
+        3.5,
+        3.5,
+        8.0
+      ]
+    },
+    {
+      "part": "horn_attach_screw_M3x6",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 64.10833863852959,
+      "bounds_mm": [
+        -2.5,
+        -2.5,
+        -2.1,
+        2.5,
+        2.5,
+        6.0
+      ]
+    },
+    {
+      "part": "bearing_6705Z",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 1242.685248461352,
+      "bounds_mm": [
+        -16.0,
+        -16.0,
+        0.0,
+        16.0,
+        16.0,
+        4.0
+      ]
+    },
+    {
+      "part": "knee_outer_keeper",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 959.8849440306187,
+      "bounds_mm": [
+        -23.45,
+        -23.45,
+        55.8,
+        23.45,
+        20.35,
+        57.4
+      ]
+    },
+    {
+      "part": "knee_inner_washer",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 875.4613415905806,
+      "bounds_mm": [
+        -13.3,
+        -13.3,
+        55.82,
+        13.3,
+        13.3,
+        57.42
+      ]
+    },
+    {
+      "part": "bearing_6902Z",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 3065.035182214529,
+      "bounds_mm": [
+        -14.0,
+        -14.0,
+        0.0,
+        14.0,
+        14.0,
+        7.0
+      ]
+    },
+    {
+      "part": "bearing_6902Z_cap",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 599.5936495140636,
+      "bounds_mm": [
+        -12.65,
+        -12.65,
+        13.84,
+        12.65,
+        12.65,
+        16.3
+      ]
+    },
+    {
+      "part": "bearing_cap_screw_M3x8",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 55.24178526870217,
+      "bounds_mm": [
+        -3.16,
+        -3.16,
+        8.3,
+        3.16,
+        3.16,
+        16.25
+      ]
+    },
+    {
+      "part": "insert_M3x5x5",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 62.83185307179725,
+      "bounds_mm": [
+        -2.5,
+        -2.5,
+        0.0,
+        2.5,
+        2.5,
+        5.0
+      ]
+    },
+    {
+      "part": "knee_screw_M3x6",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 69.84828910891535,
+      "bounds_mm": [
+        -2.85,
+        -2.85,
+        -1.8,
+        2.85,
+        2.85,
+        6.0
+      ]
+    }
+  ],
+  "servo_to_printed": [
+    {
+      "servo": "Body001 MG996R V2",
+      "part": "Bottom",
+      "type": "torso_bottom",
+      "overlap_mm3": 0.0,
+      "gap_mm": 0.0
+    },
+    {
+      "servo": "Body001 MG996R V2",
+      "part": "Top",
+      "type": "torso_top",
+      "overlap_mm3": 0.0,
+      "gap_mm": 0.29999999999999716
+    },
+    {
+      "servo": "Body002 MG996R V2",
+      "part": "Bottom",
+      "type": "torso_bottom",
+      "overlap_mm3": 0.0,
+      "gap_mm": 0.0
+    },
+    {
+      "servo": "Body002 MG996R V2",
+      "part": "Top",
+      "type": "torso_top",
+      "overlap_mm3": 0.0,
+      "gap_mm": 0.29999999999999716
+    },
+    {
+      "servo": "Body003 MG996R V2",
+      "part": "Bottom",
+      "type": "torso_bottom",
+      "overlap_mm3": 0.0,
+      "gap_mm": 0.0
+    },
+    {
+      "servo": "Body003 MG996R V2",
+      "part": "Top",
+      "type": "torso_top",
+      "overlap_mm3": 0.0,
+      "gap_mm": 0.2999999999999936
+    },
+    {
+      "servo": "Body004 MG996R V2",
+      "part": "Bottom",
+      "type": "torso_bottom",
+      "overlap_mm3": 0.0,
+      "gap_mm": 7.105427357601002e-15
+    },
+    {
+      "servo": "Body004 MG996R V2",
+      "part": "Top",
+      "type": "torso_top",
+      "overlap_mm3": 0.0,
+      "gap_mm": 0.2999999999999936
+    },
+    {
+      "servo": "Body009 MG996R V2",
+      "part": "Bottom",
+      "type": "torso_bottom",
+      "overlap_mm3": 0.0,
+      "gap_mm": 3.619667667373374
+    },
+    {
+      "servo": "Body009 MG996R V2",
+      "part": "Top",
+      "type": "torso_top",
+      "overlap_mm3": 0.0,
+      "gap_mm": 3.619667667373374
+    },
+    {
+      "servo": "Body009 MG996R V2",
+      "part": "Horn_Attach",
+      "type": "shoulder_horn_attach",
+      "overlap_mm3": 0.0,
+      "gap_mm": 0.0
+    },
+    {
+      "servo": "Body009 MG996R V2",
+      "part": "Axle_Attach",
+      "type": "shoulder_axle_attach",
+      "overlap_mm3": 0.0,
+      "gap_mm": 0.0
+    },
+    {
+      "servo": "Body009 MG996R V2",
+      "part": "Top_Front_Left",
+      "type": "thigh_direct_FL",
+      "overlap_mm3": 0.0,
+      "gap_mm": 4.299999999999997
+    },
+    {
+      "servo": "Body010 MG996R V2",
+      "part": "Bottom",
+      "type": "torso_bottom",
+      "overlap_mm3": 0.0,
+      "gap_mm": 3.6196676673732453
+    },
+    {
+      "servo": "Body010 MG996R V2",
+      "part": "Top",
+      "type": "torso_top",
+      "overlap_mm3": 0.0,
+      "gap_mm": 3.6196676673735033
+    },
+    {
+      "servo": "Body010 MG996R V2",
+      "part": "Horn_Attach001",
+      "type": "shoulder_horn_attach",
+      "overlap_mm3": 0.0,
+      "gap_mm": 0.0
+    },
+    {
+      "servo": "Body010 MG996R V2",
+      "part": "Axle_Attach001",
+      "type": "shoulder_axle_attach",
+      "overlap_mm3": 0.0,
+      "gap_mm": 0.0
+    },
+    {
+      "servo": "Body010 MG996R V2",
+      "part": "Top_Back_Left",
+      "type": "thigh_direct_BL",
+      "overlap_mm3": 0.0,
+      "gap_mm": 4.299999999999983
+    },
+    {
+      "servo": "Body011 MG996R V2",
+      "part": "Bottom",
+      "type": "torso_bottom",
+      "overlap_mm3": 0.0,
+      "gap_mm": 3.619667667372491
+    },
+    {
+      "servo": "Body011 MG996R V2",
+      "part": "Top",
+      "type": "torso_top",
+      "overlap_mm3": 0.0,
+      "gap_mm": 3.619667667372491
+    },
+    {
+      "servo": "Body011 MG996R V2",
+      "part": "Horn_Attach003",
+      "type": "shoulder_horn_attach",
+      "overlap_mm3": 0.0,
+      "gap_mm": 5.9827698351000436e-12
+    },
+    {
+      "servo": "Body011 MG996R V2",
+      "part": "Axle_Attach003",
+      "type": "shoulder_axle_attach",
+      "overlap_mm3": 0.0,
+      "gap_mm": 5.9827698351000436e-12
+    },
+    {
+      "servo": "Body011 MG996R V2",
+      "part": "Top_Front_Right",
+      "type": "thigh_direct_FR",
+      "overlap_mm3": 0.0,
+      "gap_mm": 4.299999999999983
+    },
+    {
+      "servo": "Body012 MG996R V2",
+      "part": "Bottom",
+      "type": "torso_bottom",
+      "overlap_mm3": 0.0,
+      "gap_mm": 3.6197486799929353
+    },
+    {
+      "servo": "Body012 MG996R V2",
+      "part": "Top",
+      "type": "torso_top",
+      "overlap_mm3": 0.0,
+      "gap_mm": 3.6197486799929353
+    },
+    {
+      "servo": "Body012 MG996R V2",
+      "part": "Horn_Attach002",
+      "type": "shoulder_horn_attach",
+      "overlap_mm3": 0.0,
+      "gap_mm": 0.0003661559339889209
+    },
+    {
+      "servo": "Body012 MG996R V2",
+      "part": "Axle_Attach002",
+      "type": "shoulder_axle_attach",
+      "overlap_mm3": 0.0,
+      "gap_mm": 0.00036615593400313173
+    },
+    {
+      "servo": "Body012 MG996R V2",
+      "part": "Top_Back_Right",
+      "type": "thigh_direct_BR",
+      "overlap_mm3": 0.0,
+      "gap_mm": 4.299633844059983
+    },
+    {
+      "servo": "Body017 MG996R V2",
+      "part": "Top_Front_Right",
+      "type": "thigh_direct_FR",
+      "overlap_mm3": 0.0,
+      "gap_mm": 2.299633844059798
+    },
+    {
+      "servo": "Body017 MG996R V2",
+      "part": "Bottom_R",
+      "type": "leg_bottom_R",
+      "overlap_mm3": 0.0,
+      "gap_mm": 1.4210854715202004e-14
+    },
+    {
+      "servo": "Body019 MG996R V2",
+      "part": "Top_Back_Left",
+      "type": "thigh_direct_BL",
+      "overlap_mm3": 0.0,
+      "gap_mm": 2.299633842410202
+    },
+    {
+      "servo": "Body019 MG996R V2",
+      "part": "Bottom_L001",
+      "type": "leg_bottom_L",
+      "overlap_mm3": 0.0,
+      "gap_mm": 1.2010161754005821e-09
+    },
+    {
+      "servo": "Body020 MG996R V2",
+      "part": "Top_Front_Left",
+      "type": "thigh_direct_FL",
+      "overlap_mm3": 0.0,
+      "gap_mm": 2.299633844066136
+    },
+    {
+      "servo": "Body020 MG996R V2",
+      "part": "Bottom_L",
+      "type": "leg_bottom_L",
+      "overlap_mm3": 0.0,
+      "gap_mm": 1.4210854715202004e-14
+    },
+    {
+      "servo": "Body018 MG996R V2",
+      "part": "Top_Back_Right",
+      "type": "thigh_direct_BR",
+      "overlap_mm3": 0.0,
+      "gap_mm": 2.29863384405985
+    },
+    {
+      "servo": "Body018 MG996R V2",
+      "part": "Bottom_R001",
+      "type": "leg_bottom_R",
+      "overlap_mm3": 0.0,
+      "gap_mm": 0.0006338440600046624
+    }
+  ]
+}

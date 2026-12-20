@@ -1,0 +1,198 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "f5591cb1-472a-4c37-b4fb-085735ddb25b")
+	(paper "A4")
+	(lib_symbols)
+	(sheet
+		(at 22.86 99.06)
+		(size 82.55 53.34)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "17fa48e9-3743-420b-b1a0-14c8373827ee")
+		(property "Sheetname" "motor_driver"
+			(at 22.86 98.3484 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "sheet2.kicad_sch"
+			(at 22.86 152.9846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "servo_driver"
+				(path "/f5591cb1-472a-4c37-b4fb-085735ddb25b"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 143.51 21.59)
+		(size 82.55 53.34)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "42ca8329-10da-40c4-a476-f2810c3fb330")
+		(property "Sheetname" "MAIN"
+			(at 143.51 20.8784 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "MAIN.kicad_sch"
+			(at 143.51 75.5146 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "servo_driver"
+				(path "/f5591cb1-472a-4c37-b4fb-085735ddb25b"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 143.51 99.06)
+		(size 82.55 53.34)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "4527c72c-dab1-4790-a0a6-162d43901c46")
+		(property "Sheetname" "analog_reader"
+			(at 143.51 98.3484 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "untitled.kicad_sch"
+			(at 143.51 152.9846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "servo_driver"
+				(path "/f5591cb1-472a-4c37-b4fb-085735ddb25b"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 22.86 21.59)
+		(size 82.55 53.34)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "c113b008-333f-4a06-bf14-cb89e335b743")
+		(property "Sheetname" "POWER"
+			(at 22.86 20.8784 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "POWER.kicad_sch"
+			(at 22.86 75.5146 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "servo_driver"
+				(path "/f5591cb1-472a-4c37-b4fb-085735ddb25b"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

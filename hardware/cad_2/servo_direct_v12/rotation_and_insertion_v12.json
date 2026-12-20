@@ -1,0 +1,298 @@
+{
+  "fits": [
+    {
+      "a": "Axle_Attach",
+      "b": "Bottom",
+      "gap_mm": 1.0300000000000011,
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "Axle_Attach",
+      "b": "Top",
+      "gap_mm": 1.029999999999987,
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "Axle_Attach",
+      "b": "bearing_6902Z Axle_Attach",
+      "gap_mm": 0.0,
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "Bearing cover Axle_Attach",
+      "b": "bearing_6902Z Axle_Attach",
+      "gap_mm": 0.29999999999998295,
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "knee_outer_keeper FR",
+      "b": "bearing_6705Z FR",
+      "gap_mm": 0.22360679774996628,
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "knee_inner_washer FR",
+      "b": "bearing_6705Z FR",
+      "gap_mm": 0.30000000000000426,
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "Horn_Attach",
+      "b": "Body005",
+      "gap_mm": 0.0,
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "Bottom_R",
+      "b": "Paw003",
+      "gap_mm": 7.104361463549311e-12,
+      "overlap_mm3": 0.0
+    }
+  ],
+  "knee_rotation": [
+    {
+      "deg": -90,
+      "overlap_mm3": 0.0,
+      "gap_mm": 1.7099999999999134
+    },
+    {
+      "deg": -75,
+      "overlap_mm3": 0.0,
+      "gap_mm": 1.7099999999999396
+    },
+    {
+      "deg": -60,
+      "overlap_mm3": 0.0,
+      "gap_mm": 1.7099999999999687
+    },
+    {
+      "deg": -45,
+      "overlap_mm3": 0.0,
+      "gap_mm": 1.70999999999996
+    },
+    {
+      "deg": -30,
+      "overlap_mm3": 0.0,
+      "gap_mm": 1.7099999999999596
+    },
+    {
+      "deg": -15,
+      "overlap_mm3": 0.0,
+      "gap_mm": 1.7099999999999305
+    },
+    {
+      "deg": 0,
+      "overlap_mm3": 0.0,
+      "gap_mm": 1.7099999999999085
+    },
+    {
+      "deg": 15,
+      "overlap_mm3": 0.0,
+      "gap_mm": 1.7099999999998656
+    },
+    {
+      "deg": 30,
+      "overlap_mm3": 0.0,
+      "gap_mm": 1.7099999999998592
+    },
+    {
+      "deg": 45,
+      "overlap_mm3": 0.0,
+      "gap_mm": 1.7099999999998392
+    },
+    {
+      "deg": 60,
+      "overlap_mm3": 0.0,
+      "gap_mm": 1.7099999999998328
+    },
+    {
+      "deg": 75,
+      "overlap_mm3": 0.0,
+      "gap_mm": 1.709999999999817
+    },
+    {
+      "deg": 90,
+      "overlap_mm3": 0.0,
+      "gap_mm": 1.709999999999809
+    },
+    {
+      "deg": 105,
+      "overlap_mm3": 0.0,
+      "gap_mm": 1.7099999999998032
+    },
+    {
+      "deg": 120,
+      "overlap_mm3": 0.0,
+      "gap_mm": 1.7099999999997886
+    }
+  ],
+  "shoulder_rotation": [
+    {
+      "deg": 0,
+      "frame": 0,
+      "overlap_mm3": 0.0
+    },
+    {
+      "deg": 0,
+      "frame": 1,
+      "overlap_mm3": 0.0
+    },
+    {
+      "deg": 45,
+      "frame": 0,
+      "overlap_mm3": 0.0
+    },
+    {
+      "deg": 45,
+      "frame": 1,
+      "overlap_mm3": 0.0
+    },
+    {
+      "deg": 90,
+      "frame": 0,
+      "overlap_mm3": 0.0
+    },
+    {
+      "deg": 90,
+      "frame": 1,
+      "overlap_mm3": 0.0
+    },
+    {
+      "deg": 135,
+      "frame": 0,
+      "overlap_mm3": 0.0
+    },
+    {
+      "deg": 135,
+      "frame": 1,
+      "overlap_mm3": 0.0
+    },
+    {
+      "deg": 180,
+      "frame": 0,
+      "overlap_mm3": 0.0
+    },
+    {
+      "deg": 180,
+      "frame": 1,
+      "overlap_mm3": 0.0
+    },
+    {
+      "deg": 225,
+      "frame": 0,
+      "overlap_mm3": 0.0
+    },
+    {
+      "deg": 225,
+      "frame": 1,
+      "overlap_mm3": 0.0
+    },
+    {
+      "deg": 270,
+      "frame": 0,
+      "overlap_mm3": 0.0
+    },
+    {
+      "deg": 270,
+      "frame": 1,
+      "overlap_mm3": 0.0
+    },
+    {
+      "deg": 315,
+      "frame": 0,
+      "overlap_mm3": 0.0
+    },
+    {
+      "deg": 315,
+      "frame": 1,
+      "overlap_mm3": 0.0
+    }
+  ],
+  "insertion": [
+    {
+      "bearing": "6902",
+      "offset_mm": 20.0,
+      "overlap_mm3": 0.0
+    },
+    {
+      "bearing": "6902",
+      "offset_mm": 10.0,
+      "overlap_mm3": 0.0
+    },
+    {
+      "bearing": "6902",
+      "offset_mm": 5.0,
+      "overlap_mm3": 0.0
+    },
+    {
+      "bearing": "6902",
+      "offset_mm": 1.0,
+      "overlap_mm3": 0.0
+    },
+    {
+      "bearing": "6902",
+      "offset_mm": 0.0,
+      "overlap_mm3": 0.0
+    },
+    {
+      "bearing": "6705",
+      "part": "Top_Front_Right",
+      "offset_mm": 15.0,
+      "overlap_mm3": 0.0
+    },
+    {
+      "bearing": "6705",
+      "part": "Bottom_R",
+      "offset_mm": 15.0,
+      "overlap_mm3": 0.0
+    },
+    {
+      "bearing": "6705",
+      "part": "Top_Front_Right",
+      "offset_mm": 10.0,
+      "overlap_mm3": 0.0
+    },
+    {
+      "bearing": "6705",
+      "part": "Bottom_R",
+      "offset_mm": 10.0,
+      "overlap_mm3": 0.0
+    },
+    {
+      "bearing": "6705",
+      "part": "Top_Front_Right",
+      "offset_mm": 5.0,
+      "overlap_mm3": 0.0
+    },
+    {
+      "bearing": "6705",
+      "part": "Bottom_R",
+      "offset_mm": 5.0,
+      "overlap_mm3": 0.0
+    },
+    {
+      "bearing": "6705",
+      "part": "Top_Front_Right",
+      "offset_mm": 1.0,
+      "overlap_mm3": 0.0
+    },
+    {
+      "bearing": "6705",
+      "part": "Bottom_R",
+      "offset_mm": 1.0,
+      "overlap_mm3": 0.0
+    },
+    {
+      "bearing": "6705",
+      "part": "Top_Front_Right",
+      "offset_mm": 0.0,
+      "overlap_mm3": 0.0
+    },
+    {
+      "bearing": "6705",
+      "part": "Bottom_R",
+      "offset_mm": 0.0,
+      "overlap_mm3": 0.0
+    }
+  ]
+}

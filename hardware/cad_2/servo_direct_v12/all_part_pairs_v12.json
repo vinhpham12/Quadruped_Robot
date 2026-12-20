@@ -1,0 +1,906 @@
+[
+  {
+    "a": "Bottom",
+    "type_a": "torso_bottom",
+    "b": "Top",
+    "type_b": "torso_top",
+    "gap_mm": 0.0,
+    "overlap_mm3": 0.0
+  },
+  {
+    "a": "Bottom",
+    "type_a": "torso_bottom",
+    "b": "Body005",
+    "type_b": "servo_metal_horn",
+    "gap_mm": 1.8384776310850233,
+    "overlap_mm3": 0
+  },
+  {
+    "a": "Bottom",
+    "type_a": "torso_bottom",
+    "b": "Body006",
+    "type_b": "servo_metal_horn",
+    "gap_mm": 1.8384776310849986,
+    "overlap_mm3": 0
+  },
+  {
+    "a": "Bottom",
+    "type_a": "torso_bottom",
+    "b": "Body007",
+    "type_b": "servo_metal_horn",
+    "gap_mm": 1.838477631085,
+    "overlap_mm3": 0
+  },
+  {
+    "a": "Bottom",
+    "type_a": "torso_bottom",
+    "b": "Body008",
+    "type_b": "servo_metal_horn",
+    "gap_mm": 1.8384776310850217,
+    "overlap_mm3": 0
+  },
+  {
+    "a": "Bottom",
+    "type_a": "torso_bottom",
+    "b": "Horn_Attach",
+    "type_b": "shoulder_horn_attach",
+    "gap_mm": 1.2999999999999972,
+    "overlap_mm3": 0
+  },
+  {
+    "a": "Bottom",
+    "type_a": "torso_bottom",
+    "b": "Horn_Attach001",
+    "type_b": "shoulder_horn_attach",
+    "gap_mm": 1.29999999999999,
+    "overlap_mm3": 0
+  },
+  {
+    "a": "Bottom",
+    "type_a": "torso_bottom",
+    "b": "Horn_Attach002",
+    "type_b": "shoulder_horn_attach",
+    "gap_mm": 1.2999999999999972,
+    "overlap_mm3": 0
+  },
+  {
+    "a": "Bottom",
+    "type_a": "torso_bottom",
+    "b": "Horn_Attach003",
+    "type_b": "shoulder_horn_attach",
+    "gap_mm": 1.3000000000000043,
+    "overlap_mm3": 0
+  },
+  {
+    "a": "Bottom",
+    "type_a": "torso_bottom",
+    "b": "Axle_Attach",
+    "type_b": "shoulder_axle_attach",
+    "gap_mm": 1.0300000000000011,
+    "overlap_mm3": 0
+  },
+  {
+    "a": "Bottom",
+    "type_a": "torso_bottom",
+    "b": "Axle_Attach001",
+    "type_b": "shoulder_axle_attach",
+    "gap_mm": 1.0300000000000011,
+    "overlap_mm3": 0
+  },
+  {
+    "a": "Bottom",
+    "type_a": "torso_bottom",
+    "b": "Axle_Attach002",
+    "type_b": "shoulder_axle_attach",
+    "gap_mm": 1.029999999999987,
+    "overlap_mm3": 0
+  },
+  {
+    "a": "Bottom",
+    "type_a": "torso_bottom",
+    "b": "Axle_Attach003",
+    "type_b": "shoulder_axle_attach",
+    "gap_mm": 1.029999999999987,
+    "overlap_mm3": 0
+  },
+  {
+    "a": "Bottom",
+    "type_a": "torso_bottom",
+    "b": "Top_Front_Right",
+    "type_b": "thigh_direct_FR",
+    "gap_mm": 19.916763673025287,
+    "overlap_mm3": 0
+  },
+  {
+    "a": "Bottom",
+    "type_a": "torso_bottom",
+    "b": "Top_Front_Left",
+    "type_b": "thigh_direct_FL",
+    "gap_mm": 19.916763673028722,
+    "overlap_mm3": 0
+  },
+  {
+    "a": "Bottom",
+    "type_a": "torso_bottom",
+    "b": "Top_Back_Left",
+    "type_b": "thigh_direct_BL",
+    "gap_mm": 19.91676375111194,
+    "overlap_mm3": 0
+  },
+  {
+    "a": "Bottom",
+    "type_a": "torso_bottom",
+    "b": "Top_Back_Right",
+    "type_b": "thigh_direct_BR",
+    "gap_mm": 19.916763673025304,
+    "overlap_mm3": 0
+  },
+  {
+    "a": "Bottom",
+    "type_a": "torso_bottom",
+    "b": "bearing_6902Z Axle_Attach",
+    "type_b": "bearing_6902Z",
+    "gap_mm": 0.07000000000000739,
+    "overlap_mm3": 0
+  },
+  {
+    "a": "Bottom",
+    "type_a": "torso_bottom",
+    "b": "bearing_6902Z Axle_Attach001",
+    "type_b": "bearing_6902Z",
+    "gap_mm": 0.07000000000000739,
+    "overlap_mm3": 0
+  },
+  {
+    "a": "Bottom",
+    "type_a": "torso_bottom",
+    "b": "bearing_6902Z Axle_Attach002",
+    "type_b": "bearing_6902Z",
+    "gap_mm": 0.07000000000000739,
+    "overlap_mm3": 0
+  },
+  {
+    "a": "Bottom",
+    "type_a": "torso_bottom",
+    "b": "bearing_6902Z Axle_Attach003",
+    "type_b": "bearing_6902Z",
+    "gap_mm": 0.07000000000000739,
+    "overlap_mm3": 0
+  },
+  {
+    "a": "Bottom",
+    "type_a": "torso_bottom",
+    "b": "Bearing cover Axle_Attach",
+    "type_b": "bearing_6902Z_cap",
+    "gap_mm": 0.299999999999654,
+    "overlap_mm3": 0
+  },
+  {
+    "a": "Bottom",
+    "type_a": "torso_bottom",
+    "b": "Bearing cover Axle_Attach001",
+    "type_b": "bearing_6902Z_cap",
+    "gap_mm": 0.299999999999654,
+    "overlap_mm3": 0
+  },
+  {
+    "a": "Bottom",
+    "type_a": "torso_bottom",
+    "b": "Bearing cover Axle_Attach002",
+    "type_b": "bearing_6902Z_cap",
+    "gap_mm": 0.2999999999991241,
+    "overlap_mm3": 0
+  },
+  {
+    "a": "Bottom",
+    "type_a": "torso_bottom",
+    "b": "Bearing cover Axle_Attach003",
+    "type_b": "bearing_6902Z_cap",
+    "gap_mm": 0.2999999999991241,
+    "overlap_mm3": 0
+  },
+  {
+    "a": "Top",
+    "type_a": "torso_top",
+    "b": "Body005",
+    "type_b": "servo_metal_horn",
+    "gap_mm": 1.4142135623731051,
+    "overlap_mm3": 0
+  },
+  {
+    "a": "Top",
+    "type_a": "torso_top",
+    "b": "Body006",
+    "type_b": "servo_metal_horn",
+    "gap_mm": 1.4142135623731,
+    "overlap_mm3": 0
+  },
+  {
+    "a": "Top",
+    "type_a": "torso_top",
+    "b": "Body007",
+    "type_b": "servo_metal_horn",
+    "gap_mm": 1.4142135623731,
+    "overlap_mm3": 0
+  },
+  {
+    "a": "Top",
+    "type_a": "torso_top",
+    "b": "Body008",
+    "type_b": "servo_metal_horn",
+    "gap_mm": 1.4142135623731051,
+    "overlap_mm3": 0
+  },
+  {
+    "a": "Top",
+    "type_a": "torso_top",
+    "b": "Horn_Attach",
+    "type_b": "shoulder_horn_attach",
+    "gap_mm": 1.3000000000000043,
+    "overlap_mm3": 0
+  },
+  {
+    "a": "Top",
+    "type_a": "torso_top",
+    "b": "Horn_Attach001",
+    "type_b": "shoulder_horn_attach",
+    "gap_mm": 1.3000000000000043,
+    "overlap_mm3": 0
+  },
+  {
+    "a": "Top",
+    "type_a": "torso_top",
+    "b": "Horn_Attach002",
+    "type_b": "shoulder_horn_attach",
+    "gap_mm": 1.2999999999999972,
+    "overlap_mm3": 0
+  },
+  {
+    "a": "Top",
+    "type_a": "torso_top",
+    "b": "Horn_Attach003",
+    "type_b": "shoulder_horn_attach",
+    "gap_mm": 1.2999999999999972,
+    "overlap_mm3": 0
+  },
+  {
+    "a": "Top",
+    "type_a": "torso_top",
+    "b": "Axle_Attach",
+    "type_b": "shoulder_axle_attach",
+    "gap_mm": 1.029999999999987,
+    "overlap_mm3": 0
+  },
+  {
+    "a": "Top",
+    "type_a": "torso_top",
+    "b": "Axle_Attach001",
+    "type_b": "shoulder_axle_attach",
+    "gap_mm": 1.029999999999987,
+    "overlap_mm3": 0
+  },
+  {
+    "a": "Top",
+    "type_a": "torso_top",
+    "b": "Axle_Attach002",
+    "type_b": "shoulder_axle_attach",
+    "gap_mm": 1.029999999999987,
+    "overlap_mm3": 0
+  },
+  {
+    "a": "Top",
+    "type_a": "torso_top",
+    "b": "Axle_Attach003",
+    "type_b": "shoulder_axle_attach",
+    "gap_mm": 1.0300000000000011,
+    "overlap_mm3": 0
+  },
+  {
+    "a": "Top",
+    "type_a": "torso_top",
+    "b": "Top_Front_Right",
+    "type_b": "thigh_direct_FR",
+    "gap_mm": 19.916763673025287,
+    "overlap_mm3": 0
+  },
+  {
+    "a": "Top",
+    "type_a": "torso_top",
+    "b": "Top_Front_Left",
+    "type_b": "thigh_direct_FL",
+    "gap_mm": 19.916763673028722,
+    "overlap_mm3": 0
+  },
+  {
+    "a": "Top",
+    "type_a": "torso_top",
+    "b": "Top_Back_Left",
+    "type_b": "thigh_direct_BL",
+    "gap_mm": 19.916763594792627,
+    "overlap_mm3": 0
+  },
+  {
+    "a": "Top",
+    "type_a": "torso_top",
+    "b": "Top_Back_Right",
+    "type_b": "thigh_direct_BR",
+    "gap_mm": 19.916763673025304,
+    "overlap_mm3": 0
+  },
+  {
+    "a": "Top",
+    "type_a": "torso_top",
+    "b": "bearing_6902Z Axle_Attach",
+    "type_b": "bearing_6902Z",
+    "gap_mm": 0.05999999999999586,
+    "overlap_mm3": 0
+  },
+  {
+    "a": "Top",
+    "type_a": "torso_top",
+    "b": "bearing_6902Z Axle_Attach001",
+    "type_b": "bearing_6902Z",
+    "gap_mm": 0.05999999999999455,
+    "overlap_mm3": 0
+  },
+  {
+    "a": "Top",
+    "type_a": "torso_top",
+    "b": "bearing_6902Z Axle_Attach002",
+    "type_b": "bearing_6902Z",
+    "gap_mm": 0.059999999999388105,
+    "overlap_mm3": 0
+  },
+  {
+    "a": "Top",
+    "type_a": "torso_top",
+    "b": "bearing_6902Z Axle_Attach003",
+    "type_b": "bearing_6902Z",
+    "gap_mm": 0.059999999999388084,
+    "overlap_mm3": 0
+  },
+  {
+    "a": "Top",
+    "type_a": "torso_top",
+    "b": "Bearing cover Axle_Attach",
+    "type_b": "bearing_6902Z_cap",
+    "gap_mm": 0.29999999999999943,
+    "overlap_mm3": 0
+  },
+  {
+    "a": "Top",
+    "type_a": "torso_top",
+    "b": "Bearing cover Axle_Attach001",
+    "type_b": "bearing_6902Z_cap",
+    "gap_mm": 0.2999999999999976,
+    "overlap_mm3": 0
+  },
+  {
+    "a": "Top",
+    "type_a": "torso_top",
+    "b": "Bearing cover Axle_Attach002",
+    "type_b": "bearing_6902Z_cap",
+    "gap_mm": 0.2999999999991241,
+    "overlap_mm3": 0
+  },
+  {
+    "a": "Top",
+    "type_a": "torso_top",
+    "b": "Bearing cover Axle_Attach003",
+    "type_b": "bearing_6902Z_cap",
+    "gap_mm": 0.299999999999124,
+    "overlap_mm3": 0
+  },
+  {
+    "a": "Body005",
+    "type_a": "servo_metal_horn",
+    "b": "Horn_Attach",
+    "type_b": "shoulder_horn_attach",
+    "gap_mm": 0.0,
+    "overlap_mm3": 0.0
+  },
+  {
+    "a": "Body006",
+    "type_a": "servo_metal_horn",
+    "b": "Horn_Attach001",
+    "type_b": "shoulder_horn_attach",
+    "gap_mm": 0.0,
+    "overlap_mm3": 0.0
+  },
+  {
+    "a": "Body007",
+    "type_a": "servo_metal_horn",
+    "b": "Horn_Attach003",
+    "type_b": "shoulder_horn_attach",
+    "gap_mm": 0.0,
+    "overlap_mm3": 0.0
+  },
+  {
+    "a": "Body008",
+    "type_a": "servo_metal_horn",
+    "b": "Horn_Attach002",
+    "type_b": "shoulder_horn_attach",
+    "gap_mm": 0.0,
+    "overlap_mm3": 0.0
+  },
+  {
+    "a": "Axle_Attach",
+    "type_a": "shoulder_axle_attach",
+    "b": "Top_Front_Left",
+    "type_b": "thigh_direct_FL",
+    "gap_mm": 16.263497849578943,
+    "overlap_mm3": 0
+  },
+  {
+    "a": "Axle_Attach",
+    "type_a": "shoulder_axle_attach",
+    "b": "bearing_6902Z Axle_Attach",
+    "type_b": "bearing_6902Z",
+    "gap_mm": 0.0,
+    "overlap_mm3": 0.0
+  },
+  {
+    "a": "Axle_Attach",
+    "type_a": "shoulder_axle_attach",
+    "b": "Bearing cover Axle_Attach",
+    "type_b": "bearing_6902Z_cap",
+    "gap_mm": 1.4210854715202004e-14,
+    "overlap_mm3": 0.0
+  },
+  {
+    "a": "Axle_Attach001",
+    "type_a": "shoulder_axle_attach",
+    "b": "Top_Back_Left",
+    "type_b": "thigh_direct_BL",
+    "gap_mm": 16.26350055988555,
+    "overlap_mm3": 0
+  },
+  {
+    "a": "Axle_Attach001",
+    "type_a": "shoulder_axle_attach",
+    "b": "bearing_6902Z Axle_Attach001",
+    "type_b": "bearing_6902Z",
+    "gap_mm": 0.0,
+    "overlap_mm3": 0.0
+  },
+  {
+    "a": "Axle_Attach001",
+    "type_a": "shoulder_axle_attach",
+    "b": "Bearing cover Axle_Attach001",
+    "type_b": "bearing_6902Z_cap",
+    "gap_mm": 1.4210854715202004e-14,
+    "overlap_mm3": 0.0
+  },
+  {
+    "a": "Axle_Attach002",
+    "type_a": "shoulder_axle_attach",
+    "b": "Top_Back_Right",
+    "type_b": "thigh_direct_BR",
+    "gap_mm": 16.263497849572964,
+    "overlap_mm3": 0
+  },
+  {
+    "a": "Axle_Attach002",
+    "type_a": "shoulder_axle_attach",
+    "b": "bearing_6902Z Axle_Attach002",
+    "type_b": "bearing_6902Z",
+    "gap_mm": 0.0,
+    "overlap_mm3": 0.0
+  },
+  {
+    "a": "Axle_Attach002",
+    "type_a": "shoulder_axle_attach",
+    "b": "Bearing cover Axle_Attach002",
+    "type_b": "bearing_6902Z_cap",
+    "gap_mm": 1.4210854715202004e-14,
+    "overlap_mm3": 0.0
+  },
+  {
+    "a": "Axle_Attach003",
+    "type_a": "shoulder_axle_attach",
+    "b": "Top_Front_Right",
+    "type_b": "thigh_direct_FR",
+    "gap_mm": 16.26349784957297,
+    "overlap_mm3": 0
+  },
+  {
+    "a": "Axle_Attach003",
+    "type_a": "shoulder_axle_attach",
+    "b": "bearing_6902Z Axle_Attach003",
+    "type_b": "bearing_6902Z",
+    "gap_mm": 0.0,
+    "overlap_mm3": 0.0
+  },
+  {
+    "a": "Axle_Attach003",
+    "type_a": "shoulder_axle_attach",
+    "b": "Bearing cover Axle_Attach003",
+    "type_b": "bearing_6902Z_cap",
+    "gap_mm": 1.4210854715202004e-14,
+    "overlap_mm3": 0.0
+  },
+  {
+    "a": "Body013",
+    "type_a": "servo_metal_horn",
+    "b": "Top_Front_Left",
+    "type_b": "thigh_direct_FL",
+    "gap_mm": 0.0,
+    "overlap_mm3": 0.0
+  },
+  {
+    "a": "Body014",
+    "type_a": "servo_metal_horn",
+    "b": "Top_Back_Left",
+    "type_b": "thigh_direct_BL",
+    "gap_mm": 0.0,
+    "overlap_mm3": 0.0
+  },
+  {
+    "a": "Body015",
+    "type_a": "servo_metal_horn",
+    "b": "Top_Back_Right",
+    "type_b": "thigh_direct_BR",
+    "gap_mm": 0.0,
+    "overlap_mm3": 0.0
+  },
+  {
+    "a": "Body016",
+    "type_a": "servo_metal_horn",
+    "b": "Top_Front_Right",
+    "type_b": "thigh_direct_FR",
+    "gap_mm": 0.0,
+    "overlap_mm3": 0.0
+  },
+  {
+    "a": "Top_Front_Right",
+    "type_a": "thigh_direct_FR",
+    "b": "Body021",
+    "type_b": "servo_metal_horn",
+    "gap_mm": 0.14999999998995273,
+    "overlap_mm3": 0
+  },
+  {
+    "a": "Top_Front_Right",
+    "type_a": "thigh_direct_FR",
+    "b": "Bottom_R",
+    "type_b": "leg_bottom_R",
+    "gap_mm": 1.7099999999999085,
+    "overlap_mm3": 0
+  },
+  {
+    "a": "Top_Front_Right",
+    "type_a": "thigh_direct_FR",
+    "b": "bearing_6705Z FR",
+    "type_b": "bearing_6705Z",
+    "gap_mm": 1.7763568394002505e-13,
+    "overlap_mm3": 0.0
+  },
+  {
+    "a": "Top_Front_Right",
+    "type_a": "thigh_direct_FR",
+    "b": "knee_outer_keeper FR",
+    "type_b": "knee_outer_keeper",
+    "gap_mm": 0.0,
+    "overlap_mm3": 0.0
+  },
+  {
+    "a": "Top_Front_Right",
+    "type_a": "thigh_direct_FR",
+    "b": "bearing_6902Z Axle_Attach003",
+    "type_b": "bearing_6902Z",
+    "gap_mm": 22.260855000817564,
+    "overlap_mm3": 0
+  },
+  {
+    "a": "Top_Front_Left",
+    "type_a": "thigh_direct_FL",
+    "b": "Body023",
+    "type_b": "servo_metal_horn",
+    "gap_mm": 0.1499999999991592,
+    "overlap_mm3": 0
+  },
+  {
+    "a": "Top_Front_Left",
+    "type_a": "thigh_direct_FL",
+    "b": "Bottom_L",
+    "type_b": "leg_bottom_L",
+    "gap_mm": 1.709999999999989,
+    "overlap_mm3": 0
+  },
+  {
+    "a": "Top_Front_Left",
+    "type_a": "thigh_direct_FL",
+    "b": "bearing_6705Z FL",
+    "type_b": "bearing_6705Z",
+    "gap_mm": 1.2789769243681803e-13,
+    "overlap_mm3": 0.0
+  },
+  {
+    "a": "Top_Front_Left",
+    "type_a": "thigh_direct_FL",
+    "b": "knee_outer_keeper FL",
+    "type_b": "knee_outer_keeper",
+    "gap_mm": 0.0,
+    "overlap_mm3": 0.0
+  },
+  {
+    "a": "Top_Front_Left",
+    "type_a": "thigh_direct_FL",
+    "b": "bearing_6902Z Axle_Attach",
+    "type_b": "bearing_6902Z",
+    "gap_mm": 22.26085500082275,
+    "overlap_mm3": 0
+  },
+  {
+    "a": "Top_Back_Left",
+    "type_a": "thigh_direct_BL",
+    "b": "Body024",
+    "type_b": "servo_metal_horn",
+    "gap_mm": 0.14961883025114192,
+    "overlap_mm3": 0
+  },
+  {
+    "a": "Top_Back_Left",
+    "type_a": "thigh_direct_BL",
+    "b": "Bottom_L001",
+    "type_b": "leg_bottom_L",
+    "gap_mm": 1.7099999999985562,
+    "overlap_mm3": 0
+  },
+  {
+    "a": "Top_Back_Left",
+    "type_a": "thigh_direct_BL",
+    "b": "bearing_6705Z BL",
+    "type_b": "bearing_6705Z",
+    "gap_mm": 1.4210854715202004e-14,
+    "overlap_mm3": 0.0
+  },
+  {
+    "a": "Top_Back_Left",
+    "type_a": "thigh_direct_BL",
+    "b": "knee_outer_keeper BL",
+    "type_b": "knee_outer_keeper",
+    "gap_mm": 0.0,
+    "overlap_mm3": 0.0
+  },
+  {
+    "a": "Top_Back_Left",
+    "type_a": "thigh_direct_BL",
+    "b": "bearing_6902Z Axle_Attach001",
+    "type_b": "bearing_6902Z",
+    "gap_mm": 22.260855000713807,
+    "overlap_mm3": 0
+  },
+  {
+    "a": "Top_Back_Right",
+    "type_a": "thigh_direct_BR",
+    "b": "Body022",
+    "type_b": "servo_metal_horn",
+    "gap_mm": 0.14999999999003927,
+    "overlap_mm3": 0
+  },
+  {
+    "a": "Top_Back_Right",
+    "type_a": "thigh_direct_BR",
+    "b": "Bottom_R001",
+    "type_b": "leg_bottom_R",
+    "gap_mm": 1.7099999999997522,
+    "overlap_mm3": 0
+  },
+  {
+    "a": "Top_Back_Right",
+    "type_a": "thigh_direct_BR",
+    "b": "bearing_6705Z BR",
+    "type_b": "bearing_6705Z",
+    "gap_mm": 1.3500311979441904e-13,
+    "overlap_mm3": 0.0
+  },
+  {
+    "a": "Top_Back_Right",
+    "type_a": "thigh_direct_BR",
+    "b": "knee_outer_keeper BR",
+    "type_b": "knee_outer_keeper",
+    "gap_mm": 0.0,
+    "overlap_mm3": 0.0
+  },
+  {
+    "a": "Top_Back_Right",
+    "type_a": "thigh_direct_BR",
+    "b": "bearing_6902Z Axle_Attach002",
+    "type_b": "bearing_6902Z",
+    "gap_mm": 22.260855000817585,
+    "overlap_mm3": 0
+  },
+  {
+    "a": "Bottom_L",
+    "type_a": "leg_bottom_L",
+    "b": "Paw",
+    "type_b": "paw",
+    "gap_mm": 6.285394210927362e-11,
+    "overlap_mm3": 0.0
+  },
+  {
+    "a": "Bottom_L",
+    "type_a": "leg_bottom_L",
+    "b": "bearing_6705Z FL",
+    "type_b": "bearing_6705Z",
+    "gap_mm": 0.0,
+    "overlap_mm3": 0.0
+  },
+  {
+    "a": "Bottom_L",
+    "type_a": "leg_bottom_L",
+    "b": "knee_outer_keeper FL",
+    "type_b": "knee_outer_keeper",
+    "gap_mm": 2.5999999999999943,
+    "overlap_mm3": 0
+  },
+  {
+    "a": "Bottom_L",
+    "type_a": "leg_bottom_L",
+    "b": "knee_inner_washer FL",
+    "type_b": "knee_inner_washer",
+    "gap_mm": 0.0,
+    "overlap_mm3": 0.0
+  },
+  {
+    "a": "Bottom_L001",
+    "type_a": "leg_bottom_L",
+    "b": "Paw001",
+    "type_b": "paw",
+    "gap_mm": 4.400278435744946e-11,
+    "overlap_mm3": 0.0
+  },
+  {
+    "a": "Bottom_L001",
+    "type_a": "leg_bottom_L",
+    "b": "bearing_6705Z BL",
+    "type_b": "bearing_6705Z",
+    "gap_mm": 7.105427357601002e-15,
+    "overlap_mm3": 0.0
+  },
+  {
+    "a": "Bottom_L001",
+    "type_a": "leg_bottom_L",
+    "b": "knee_outer_keeper BL",
+    "type_b": "knee_outer_keeper",
+    "gap_mm": 2.5999999999999956,
+    "overlap_mm3": 0
+  },
+  {
+    "a": "Bottom_L001",
+    "type_a": "leg_bottom_L",
+    "b": "knee_inner_washer BL",
+    "type_b": "knee_inner_washer",
+    "gap_mm": 0.0,
+    "overlap_mm3": 0.0
+  },
+  {
+    "a": "Bottom_R",
+    "type_a": "leg_bottom_R",
+    "b": "Paw003",
+    "type_b": "paw",
+    "gap_mm": 7.104361463549311e-12,
+    "overlap_mm3": 0.0
+  },
+  {
+    "a": "Bottom_R",
+    "type_a": "leg_bottom_R",
+    "b": "bearing_6705Z FR",
+    "type_b": "bearing_6705Z",
+    "gap_mm": 7.105427357601002e-15,
+    "overlap_mm3": 0.0
+  },
+  {
+    "a": "Bottom_R",
+    "type_a": "leg_bottom_R",
+    "b": "knee_outer_keeper FR",
+    "type_b": "knee_outer_keeper",
+    "gap_mm": 2.5999999999999943,
+    "overlap_mm3": 0
+  },
+  {
+    "a": "Bottom_R",
+    "type_a": "leg_bottom_R",
+    "b": "knee_inner_washer FR",
+    "type_b": "knee_inner_washer",
+    "gap_mm": 1.4210854715202004e-14,
+    "overlap_mm3": 0.0
+  },
+  {
+    "a": "Bottom_R001",
+    "type_a": "leg_bottom_R",
+    "b": "Paw002",
+    "type_b": "paw",
+    "gap_mm": 0.0,
+    "overlap_mm3": 0.0
+  },
+  {
+    "a": "Bottom_R001",
+    "type_a": "leg_bottom_R",
+    "b": "bearing_6705Z BR",
+    "type_b": "bearing_6705Z",
+    "gap_mm": 0.00036615594000721785,
+    "overlap_mm3": 0
+  },
+  {
+    "a": "Bottom_R001",
+    "type_a": "leg_bottom_R",
+    "b": "knee_outer_keeper BR",
+    "type_b": "knee_outer_keeper",
+    "gap_mm": 2.6000000257826197,
+    "overlap_mm3": 0
+  },
+  {
+    "a": "Bottom_R001",
+    "type_a": "leg_bottom_R",
+    "b": "knee_inner_washer BR",
+    "type_b": "knee_inner_washer",
+    "gap_mm": 0.0003661559400143233,
+    "overlap_mm3": 0
+  },
+  {
+    "a": "knee_outer_keeper FR",
+    "type_a": "knee_outer_keeper",
+    "b": "knee_inner_washer FR",
+    "type_b": "knee_inner_washer",
+    "gap_mm": 1.6999999999999886,
+    "overlap_mm3": 0
+  },
+  {
+    "a": "knee_outer_keeper FL",
+    "type_a": "knee_outer_keeper",
+    "b": "knee_inner_washer FL",
+    "type_b": "knee_inner_washer",
+    "gap_mm": 1.6999999999999968,
+    "overlap_mm3": 0
+  },
+  {
+    "a": "knee_outer_keeper BL",
+    "type_a": "knee_outer_keeper",
+    "b": "knee_inner_washer BL",
+    "type_b": "knee_inner_washer",
+    "gap_mm": 1.6999999999974005,
+    "overlap_mm3": 0
+  },
+  {
+    "a": "knee_outer_keeper BR",
+    "type_a": "knee_outer_keeper",
+    "b": "knee_inner_washer BR",
+    "type_b": "knee_inner_washer",
+    "gap_mm": 1.699999999999996,
+    "overlap_mm3": 0
+  },
+  {
+    "a": "bearing_6902Z Axle_Attach",
+    "type_a": "bearing_6902Z",
+    "b": "Bearing cover Axle_Attach",
+    "type_b": "bearing_6902Z_cap",
+    "gap_mm": 0.29999999999998295,
+    "overlap_mm3": 0
+  },
+  {
+    "a": "bearing_6902Z Axle_Attach001",
+    "type_a": "bearing_6902Z",
+    "b": "Bearing cover Axle_Attach001",
+    "type_b": "bearing_6902Z_cap",
+    "gap_mm": 0.29999999999998295,
+    "overlap_mm3": 0
+  },
+  {
+    "a": "bearing_6902Z Axle_Attach002",
+    "type_a": "bearing_6902Z",
+    "b": "Bearing cover Axle_Attach002",
+    "type_b": "bearing_6902Z_cap",
+    "gap_mm": 0.29999999999998295,
+    "overlap_mm3": 0
+  },
+  {
+    "a": "bearing_6902Z Axle_Attach003",
+    "type_a": "bearing_6902Z",
+    "b": "Bearing cover Axle_Attach003",
+    "type_b": "bearing_6902Z_cap",
+    "gap_mm": 0.29999999999998295,
+    "overlap_mm3": 0
+  }
+]
