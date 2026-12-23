@@ -1,0 +1,779 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This URDF was automatically created by SolidWorks to URDF Exporter! Originally created by Stephen Brawner (brawner@gmail.com) 
+     Commit Version: 1.6.0-4-g7f85cfe  Build Version: 1.6.7995.38578
+     For more information, please see http://wiki.ros.org/sw_urdf_exporter -->
+<robot
+  name="full_robot_servo_direct_v12">
+  <link
+    name="base_link">
+    <inertial>
+      <origin
+        xyz="-1.1152E-05 -0.00026334 0.012464"
+        rpy="0 0 0" />
+      <mass
+        value="0.28114" />
+      <inertia
+        ixx="0.00024584"
+        ixy="3.5702E-07"
+        ixz="-2.3603E-09"
+        iyy="0.00011014"
+        iyz="-1.4522E-07"
+        izz="0.00033968" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://full_robot_servo_direct_v12/meshes/base_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.69804 0.69804 0.69804 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://full_robot_servo_direct_v12/meshes/base_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <link
+    name=" shoulder_FR">
+    <inertial>
+      <origin
+        xyz="-3.3413E-08 -0.0074644 0.026908"
+        rpy="0 0 0" />
+      <mass
+        value="0.060911" />
+      <inertia
+        ixx="1.4199E-05"
+        ixy="1.0024E-12"
+        ixz="-6.2325E-13"
+        iyy="9.6041E-06"
+        iyz="4.0224E-09"
+        izz="8.673E-06" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://full_robot_servo_direct_v12/meshes/ shoulder_FR.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.69804 0.69804 0.69804 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://full_robot_servo_direct_v12/meshes/ shoulder_FR.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name=" shoulder_FR_joint"
+    type="revolute">
+    <origin
+      xyz="-0.056238 -0.0579 0.0103"
+      rpy="1.5708 1.5708 0" />
+    <parent
+      link="base_link" />
+    <child
+      link=" shoulder_FR" />
+    <axis
+      xyz="0 0 -1" />
+    <limit
+      lower="-0.2618"
+      upper="0.2618"
+      effort="1.5"
+      velocity="6" />
+    <dynamics
+      damping="0.08"
+      friction="0.02" />
+  </joint>
+  <link
+    name=" thigh_FR">
+    <inertial>
+      <origin
+        xyz="0.059552 -3.794E-05 -0.0089852"
+        rpy="0 0 0" />
+      <mass
+        value="0.025091" />
+      <inertia
+        ixx="9.937E-06"
+        ixy="-9.7475E-09"
+        ixz="3.2449E-06"
+        iyy="2.0839E-05"
+        iyz="-2.3134E-14"
+        izz="1.4516E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://full_robot_servo_direct_v12/meshes/ thigh_FR.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.69804 0.69804 0.69804 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://full_robot_servo_direct_v12/meshes/ thigh_FR.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name=" hip_FR_joint"
+    type="revolute">
+    <origin
+      xyz="0 -0.032383 0.037238"
+      rpy="1.5708 0 0" />
+    <parent
+      link=" shoulder_FR" />
+    <child
+      link=" thigh_FR" />
+    <axis
+      xyz="0 0 -1" />
+    <limit
+      lower="-0.43633"
+      upper="0.43633"
+      effort="1.5"
+      velocity="6" />
+    <dynamics
+      damping="0.08"
+      friction="0.02" />
+  </joint>
+  <link
+    name=" lower_leg_FR">
+    <inertial>
+      <origin
+        xyz="0.031299 -0.00014521 -0.023639"
+        rpy="0 0 0" />
+      <mass
+        value="0.087794" />
+      <inertia
+        ixx="1.491E-05"
+        ixy="-6.4696E-07"
+        ixz="-6.5005E-06"
+        iyy="4.1488E-05"
+        iyz="-1.2857E-07"
+        izz="3.5498E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://full_robot_servo_direct_v12/meshes/ lower_leg_FR.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.69804 0.69804 0.69804 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://full_robot_servo_direct_v12/meshes/ lower_leg_FR.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name=" knee_FR_joint"
+    type="revolute">
+    <origin
+      xyz="0.099962 -3.7973E-05 0.007779"
+      rpy="0 0 0" />
+    <parent
+      link=" thigh_FR" />
+    <child
+      link=" lower_leg_FR" />
+    <axis
+      xyz="0 0 -1" />
+    <limit
+      lower="-0.43633"
+      upper="0.43633"
+      effort="1.5"
+      velocity="6" />
+    <dynamics
+      damping="0.08"
+      friction="0.02" />
+  </joint>
+  <link
+    name="shoulder_FL">
+    <inertial>
+      <origin
+        xyz="3.3413E-08 0.0074644 0.026908"
+        rpy="0 0 0" />
+      <mass
+        value="0.060911" />
+      <inertia
+        ixx="1.4199E-05"
+        ixy="1.0024E-12"
+        ixz="6.2325E-13"
+        iyy="9.6041E-06"
+        iyz="-4.0224E-09"
+        izz="8.673E-06" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://full_robot_servo_direct_v12/meshes/shoulder_FL.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.69804 0.69804 0.69804 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://full_robot_servo_direct_v12/meshes/shoulder_FL.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="shoulder_FL_joint"
+    type="revolute">
+    <origin
+      xyz="0.056238 -0.0579 0.0103"
+      rpy="1.5708 1.5708 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="shoulder_FL" />
+    <axis
+      xyz="0 0 -1" />
+    <limit
+      lower="-0.2618"
+      upper="0.2618"
+      effort="1.5"
+      velocity="6" />
+    <dynamics
+      damping="0.08"
+      friction="0.02" />
+  </joint>
+  <link
+    name="thigh_FL">
+    <inertial>
+      <origin
+        xyz="0.059552 7.9461E-11 -0.0089837"
+        rpy="0 0 0" />
+      <mass
+        value="0.025091" />
+      <inertia
+        ixx="9.937E-06"
+        ixy="-9.7475E-09"
+        ixz="3.2449E-06"
+        iyy="2.0839E-05"
+        iyz="-2.3134E-14"
+        izz="1.4516E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://full_robot_servo_direct_v12/meshes/thigh_FL.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.89804 0.91765 0.92941 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://full_robot_servo_direct_v12/meshes/thigh_FL.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="hip_FL_joint"
+    type="revolute">
+    <origin
+      xyz="0 0.032383 0.0372"
+      rpy="-1.5708 0 0" />
+    <parent
+      link="shoulder_FL" />
+    <child
+      link="thigh_FL" />
+    <axis
+      xyz="0 0 -1" />
+    <limit
+      lower="-0.43633"
+      upper="0.43633"
+      effort="1.5"
+      velocity="6" />
+    <dynamics
+      damping="0.08"
+      friction="0.02" />
+  </joint>
+  <link
+    name="lower_leg_FL">
+    <inertial>
+      <origin
+        xyz="0.031299 0.00014528 -0.02364"
+        rpy="0 0 0" />
+      <mass
+        value="0.087794" />
+      <inertia
+        ixx="1.491E-05"
+        ixy="6.4696E-07"
+        ixz="-6.5005E-06"
+        iyy="4.1488E-05"
+        iyz="1.2846E-07"
+        izz="3.5498E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://full_robot_servo_direct_v12/meshes/lower_leg_FL.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.69804 0.69804 0.69804 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://full_robot_servo_direct_v12/meshes/lower_leg_FL.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="knee_FL_joint"
+    type="revolute">
+    <origin
+      xyz="0.099962 0 0.007779"
+      rpy="0 0 0" />
+    <parent
+      link="thigh_FL" />
+    <child
+      link="lower_leg_FL" />
+    <axis
+      xyz="0 0 -1" />
+    <limit
+      lower="-0.43633"
+      upper="0.43633"
+      effort="1.5"
+      velocity="6" />
+    <dynamics
+      damping="0.08"
+      friction="0.02" />
+  </joint>
+  <link
+    name="shoulder_BR">
+    <inertial>
+      <origin
+        xyz="3.3413E-08 0.0074644 0.026908"
+        rpy="0 0 0" />
+      <mass
+        value="0.060911" />
+      <inertia
+        ixx="1.4199E-05"
+        ixy="1.0024E-12"
+        ixz="6.2325E-13"
+        iyy="9.6041E-06"
+        iyz="-4.0224E-09"
+        izz="8.673E-06" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://full_robot_servo_direct_v12/meshes/shoulder_BR.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.89804 0.91765 0.92941 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://full_robot_servo_direct_v12/meshes/shoulder_BR.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="shoulder_BR_joint"
+    type="revolute">
+    <origin
+      xyz="-0.056238 0.0579 0.0103"
+      rpy="-1.570796326795 1.570796326795 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="shoulder_BR" />
+    <axis
+      xyz="0 0 -1" />
+    <limit
+      lower="-0.2618"
+      upper="0.2618"
+      effort="1.5"
+      velocity="6" />
+    <dynamics
+      damping="0.08"
+      friction="0.02" />
+  </joint>
+  <link
+    name="thigh_BR">
+    <inertial>
+      <origin
+        xyz="0.059552 3.794E-05 -0.0089852"
+        rpy="0 0 0" />
+      <mass
+        value="0.025091" />
+      <inertia
+        ixx="9.937E-06"
+        ixy="-9.7475E-09"
+        ixz="3.2449E-06"
+        iyy="2.0839E-05"
+        iyz="-2.3133E-14"
+        izz="1.4516E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://full_robot_servo_direct_v12/meshes/thigh_BR.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.89804 0.91765 0.92941 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://full_robot_servo_direct_v12/meshes/thigh_BR.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="hip_BR_joint"
+    type="revolute">
+    <origin
+      xyz="0 0.032383 0.037238"
+      rpy="-1.5708 0 0" />
+    <parent
+      link="shoulder_BR" />
+    <child
+      link="thigh_BR" />
+    <axis
+      xyz="0 0 -1" />
+    <limit
+      lower="-0.43633"
+      upper="0.43633"
+      effort="1.5"
+      velocity="6" />
+    <dynamics
+      damping="0.08"
+      friction="0.02" />
+  </joint>
+  <link
+    name="lower_leg_BR">
+    <inertial>
+      <origin
+        xyz="0.031299 -0.00014521 -0.023639"
+        rpy="0 0 0" />
+      <mass
+        value="0.087794" />
+      <inertia
+        ixx="1.491E-05"
+        ixy="-6.4696E-07"
+        ixz="-6.5005E-06"
+        iyy="4.1488E-05"
+        iyz="-1.2857E-07"
+        izz="3.5498E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://full_robot_servo_direct_v12/meshes/lower_leg_BR.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.69804 0.69804 0.69804 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://full_robot_servo_direct_v12/meshes/lower_leg_BR.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="knee_BR_joint"
+    type="revolute">
+    <origin
+      xyz="0.099962 3.7908E-05 0.007779"
+      rpy="0 0 0" />
+    <parent
+      link="thigh_BR" />
+    <child
+      link="lower_leg_BR" />
+    <axis
+      xyz="0 0 -1" />
+    <limit
+      lower="-0.43633"
+      upper="0.43633"
+      effort="1.5"
+      velocity="6" />
+    <dynamics
+      damping="0.08"
+      friction="0.02" />
+  </joint>
+  <link
+    name="shoulder_BL">
+    <inertial>
+      <origin
+        xyz="2.6584E-07 -0.0074644 0.026904"
+        rpy="0 0 0" />
+      <mass
+        value="0.060911" />
+      <inertia
+        ixx="1.4199E-05"
+        ixy="1.0024E-12"
+        ixz="-6.2325E-13"
+        iyy="9.6041E-06"
+        iyz="4.0224E-09"
+        izz="8.673E-06" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://full_robot_servo_direct_v12/meshes/shoulder_BL.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.69804 0.69804 0.69804 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://full_robot_servo_direct_v12/meshes/shoulder_BL.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="shoulder_BL_joint"
+    type="revolute">
+    <origin
+      xyz="0.056238 0.0579 0.0103"
+      rpy="-1.570796326795 1.570796326795 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="shoulder_BL" />
+    <axis
+      xyz="0 0 -1" />
+    <limit
+      lower="-0.2618"
+      upper="0.2618"
+      effort="1.5"
+      velocity="6" />
+    <dynamics
+      damping="0.08"
+      friction="0.02" />
+  </joint>
+  <link
+    name="thigh_BL">
+    <inertial>
+      <origin
+        xyz="0.059552 -3.795E-05 -0.0089837"
+        rpy="0 0 0" />
+      <mass
+        value="0.025091" />
+      <inertia
+        ixx="9.937E-06"
+        ixy="-9.7386E-09"
+        ixz="3.2449E-06"
+        iyy="2.0839E-05"
+        iyz="5.2267E-12"
+        izz="1.4516E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://full_robot_servo_direct_v12/meshes/thigh_BL.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.89804 0.91765 0.92941 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://full_robot_servo_direct_v12/meshes/thigh_BL.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="hip_BL_joint"
+    type="revolute">
+    <origin
+      xyz="0 -0.032383 0.037238"
+      rpy="1.5708 0 0" />
+    <parent
+      link="shoulder_BL" />
+    <child
+      link="thigh_BL" />
+    <axis
+      xyz="0 0 -1" />
+    <limit
+      lower="-0.43633"
+      upper="0.43633"
+      effort="1.5"
+      velocity="6" />
+    <dynamics
+      damping="0.08"
+      friction="0.02" />
+  </joint>
+  <link
+    name="lower_leg_BL">
+    <inertial>
+      <origin
+        xyz="0.031299 0.00014528 -0.02364"
+        rpy="0 0 0" />
+      <mass
+        value="0.087794" />
+      <inertia
+        ixx="1.491E-05"
+        ixy="6.4696E-07"
+        ixz="-6.5005E-06"
+        iyy="4.1488E-05"
+        iyz="1.2846E-07"
+        izz="3.5498E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://full_robot_servo_direct_v12/meshes/lower_leg_BL.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.69804 0.69804 0.69804 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://full_robot_servo_direct_v12/meshes/lower_leg_BL.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="knee_BL_joint"
+    type="revolute">
+    <origin
+      xyz="0.099962 -3.7973E-05 0.007779"
+      rpy="0 0 0" />
+    <parent
+      link="thigh_BL" />
+    <child
+      link="lower_leg_BL" />
+    <axis
+      xyz="0 0 -1" />
+    <limit
+      lower="-0.43633"
+      upper="0.43633"
+      effort="1.5"
+      velocity="6" />
+    <dynamics
+      damping="0.08"
+      friction="0.02" />
+  </joint>
+</robot>
