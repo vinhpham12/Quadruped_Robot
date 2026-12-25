@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="utf-8"?>
+<mujoco model="quadruped_v12">
+  <compiler angle="radian" meshdir="../../full_robot_servo_direct_v12/meshes" inertiafromgeom="false" />
+  <option timestep="0.002" integrator="implicitfast" iterations="20" ls_iterations="10" />
+  <size nkey="1" />
+  <visual>
+    <global azimuth="135" elevation="-22" />
+  </visual>
+  <statistic center="0 0 0.12" extent="0.40" />
+  <default>
+    <joint armature="0.004" damping="0.08" frictionloss="0.02" />
+    <position kp="15.0" kv="0.90" ctrllimited="true" forcelimited="true" forcerange="-1.5 1.5" />
+  </default>
+  <asset>
+    <texture name="floor_tex" type="2d" builtin="checker" rgb1="0.18 0.21 0.25" rgb2="0.28 0.32 0.37" width="256" height="256" />
+    <material name="floor_mat" texture="floor_tex" texrepeat="24 24" texuniform="true" />
+    <material name="cad_gray" rgba="0.68 0.70 0.73 1" />
+    <material name="cad_silver" rgba="0.86 0.89 0.92 1" />
+    <material name="col_vis" rgba="0.2 0.8 0.4 0.35" />
+    <material name="coat_cyan" rgba="0.14 0.82 0.92 1" />
+    <material name="coat_magenta" rgba="0.90 0.28 0.78 1" />
+    <material name="coat_red" rgba="0.92 0.24 0.24 1" />
+    <material name="coat_teal" rgba="0.16 0.72 0.68 1" />
+    <material name="coat_lime" rgba="0.58 0.90 0.22 1" />
+    <material name="coat_blue" rgba="0.26 0.58 0.95 1" />
+    <material name="coat_orange" rgba="0.95 0.50 0.18 1" />
+    <material name="coat_green" rgba="0.25 0.80 0.48 1" />
+    <material name="coat_gold" rgba="0.94 0.76 0.20 1" />
+    <material name="coat_violet" rgba="0.70 0.48 0.95 1" />
+    <material name="coat_indigo" rgba="0.38 0.42 0.95 1" />
+    <material name="coat_coral" rgba="0.98 0.46 0.42 1" />
+    <material name="coat_emerald" rgba="0.18 0.72 0.58 1" />
+    <material name="coat_pink" rgba="0.96 0.50 0.74 1" />
+    <material name="coat_ice" rgba="0.74 0.86 0.96 1" />
+    <mesh name="base_link" file="base_link.STL" />
+    <mesh name="shoulder_FR" file="shoulder_FR.STL" />
+    <mesh name="thigh_FR" file="thigh_FR.STL" />
+    <mesh name="lower_leg_FR" file="lower_leg_FR.STL" />
+    <mesh name="shoulder_FL" file="shoulder_FL.STL" />
+    <mesh name="thigh_FL" file="thigh_FL.STL" />
+    <mesh name="lower_leg_FL" file="lower_leg_FL.STL" />
+    <mesh name="shoulder_BR" file="shoulder_BR.STL" />
+    <mesh name="thigh_BR" file="thigh_BR.STL" />
+    <mesh name="lower_leg_BR" file="lower_leg_BR.STL" />
+    <mesh name="shoulder_BL" file="shoulder_BL.STL" />
+    <mesh name="thigh_BL" file="thigh_BL.STL" />
+    <mesh name="lower_leg_BL" file="lower_leg_BL.STL" />
+  </asset>
+  <worldbody>
+    <light pos="0.8 -0.6 2.2" dir="-0.15 0.25 -1" directional="true" diffuse="0.9 0.9 0.9" />
+    <geom name="floor" type="plane" size="12.0 12.0 0.1" material="floor_mat" contype="1" conaffinity="2" condim="3" friction="0.95 0.005 0.0001" />
+    <geom name="obs_tr_st_u0" type="box" pos="0.54 3.5 0.008" size="0.09 0.75 0.008" contype="1" conaffinity="2" condim="3" friction="0.95 0.005 0.0001" rgba="0.28 0.56 0.88 1" />
+    <geom name="obs_tr_st_u1" type="box" pos="0.72 3.5 0.016" size="0.09 0.75 0.016" contype="1" conaffinity="2" condim="3" friction="0.95 0.005 0.0001" rgba="0.28 0.56 0.88 1" />
+    <geom name="obs_tr_st_u2" type="box" pos="0.9 3.5 0.024" size="0.09 0.75 0.024" contype="1" conaffinity="2" condim="3" friction="0.95 0.005 0.0001" rgba="0.28 0.56 0.88 1" />
+    <geom name="obs_tr_st_u3" type="box" pos="1.08 3.5 0.032" size="0.09 0.75 0.032" contype="1" conaffinity="2" condim="3" friction="0.95 0.005 0.0001" rgba="0.28 0.56 0.88 1" />
+    <geom name="obs_tr_st_u4" type="box" pos="1.26 3.5 0.04" size="0.09 0.75 0.04" contype="1" conaffinity="2" condim="3" friction="0.95 0.005 0.0001" rgba="0.28 0.56 0.88 1" />
+    <geom name="obs_tr_st_top" type="box" pos="1.53 3.5 0.04" size="0.18 0.75 0.04" contype="1" conaffinity="2" condim="3" friction="0.95 0.005 0.0001" rgba="0.28 0.56 0.88 1" />
+    <geom name="obs_tr_st_d4" type="box" pos="1.8 3.5 0.032" size="0.09 0.75 0.032" contype="1" conaffinity="2" condim="3" friction="0.95 0.005 0.0001" rgba="0.28 0.56 0.88 1" />
+    <geom name="obs_tr_st_d3" type="box" pos="1.98 3.5 0.024" size="0.09 0.75 0.024" contype="1" conaffinity="2" condim="3" friction="0.95 0.005 0.0001" rgba="0.28 0.56 0.88 1" />
+    <geom name="obs_tr_st_d2" type="box" pos="2.16 3.5 0.016" size="0.09 0.75 0.016" contype="1" conaffinity="2" condim="3" friction="0.95 0.005 0.0001" rgba="0.28 0.56 0.88 1" />
+    <geom name="obs_tr_st_d1" type="box" pos="2.34 3.5 0.008" size="0.09 0.75 0.008" contype="1" conaffinity="2" condim="3" friction="0.95 0.005 0.0001" rgba="0.28 0.56 0.88 1" />
+    <geom name="obs_tr_un_b0" type="box" pos="0.495 -3.3436 0.006" size="0.075 0.1632 0.006" contype="1" conaffinity="2" condim="3" friction="0.95 0.005 0.0001" rgba="0.88 0.48 0.18 1" />
+    <geom name="obs_tr_un_b1" type="box" pos="0.715 -3.6564 0.0085" size="0.075 0.1632 0.0085" contype="1" conaffinity="2" condim="3" friction="0.95 0.005 0.0001" rgba="0.72 0.38 0.16 1" />
+    <geom name="obs_tr_un_b2" type="box" pos="0.92 -3.5 0.005" size="0.055 0.34 0.005" contype="1" conaffinity="2" condim="3" friction="0.95 0.005 0.0001" rgba="0.88 0.48 0.18 1" />
+    <geom name="obs_tr_un_b3" type="box" pos="1.155 -3.3436 0.008" size="0.075 0.1632 0.008" contype="1" conaffinity="2" condim="3" friction="0.95 0.005 0.0001" rgba="0.88 0.48 0.18 1" />
+    <geom name="obs_tr_un_b4" type="box" pos="1.375 -3.6564 0.007" size="0.075 0.1632 0.007" contype="1" conaffinity="2" condim="3" friction="0.95 0.005 0.0001" rgba="0.72 0.38 0.16 1" />
+    <geom name="obs_tr_un_b5" type="box" pos="1.58 -3.5 0.008" size="0.055 0.34 0.008" contype="1" conaffinity="2" condim="3" friction="0.95 0.005 0.0001" rgba="0.88 0.48 0.18 1" />
+    <geom name="obs_tr_un_b6" type="box" pos="1.815 -3.3436 0.006" size="0.075 0.1632 0.006" contype="1" conaffinity="2" condim="3" friction="0.95 0.005 0.0001" rgba="0.88 0.48 0.18 1" />
+    <geom name="obs_tr_un_b7" type="box" pos="2.035 -3.6564 0.0085" size="0.075 0.1632 0.0085" contype="1" conaffinity="2" condim="3" friction="0.95 0.005 0.0001" rgba="0.72 0.38 0.16 1" />
+    <geom name="obs_tr_un_b8" type="box" pos="2.24 -3.5 0.005" size="0.055 0.34 0.005" contype="1" conaffinity="2" condim="3" friction="0.95 0.005 0.0001" rgba="0.88 0.48 0.18 1" />
+    <geom name="obs_tr_un_b9" type="box" pos="2.475 -3.3436 0.008" size="0.075 0.1632 0.008" contype="1" conaffinity="2" condim="3" friction="0.95 0.005 0.0001" rgba="0.88 0.48 0.18 1" />
+    <geom name="obs_tr_rm_up" type="box" pos="0.7019578929 7 0.0219910264" size="0.282416109 0.75 0.015" contype="1" conaffinity="2" condim="3" friction="0.95 0.005 0.0001" rgba="0.24 0.72 0.46 1" euler="0 -0.13089969 0" />
+    <geom name="obs_tr_rm_plat" type="box" pos="1.16 7 0.03686269932" size="0.18 0.75 0.03686269932" contype="1" conaffinity="2" condim="3" friction="0.95 0.005 0.0001" rgba="0.24 0.72 0.46 1" />
+    <geom name="obs_tr_rm_dn" type="box" pos="1.618042107 7 0.0219910264" size="0.282416109 0.75 0.015" contype="1" conaffinity="2" condim="3" friction="0.95 0.005 0.0001" rgba="0.24 0.72 0.46 1" euler="0 0.13089969 0" />
+    <body name="base_link" pos="0 0 0.1841239028">
+      <freejoint name="floating_base" />
+      <site name="imu_site" pos="0 0 0.01" size="0.005" />
+      <inertial pos="0.00058727697 -7.7895951e-06 0.010251304" mass="0.40273255" fullinertia="0.00091885 0.0018223678 0.0026851929 -4.9765932e-07 -6.3418875e-07 3.6907757e-08" />
+      <geom name="base_link_visual" type="mesh" mesh="base_link" material="cad_gray" contype="0" conaffinity="0" group="1" />
+      <geom name="col_base_spine" type="box" pos="0 0 0.0103" size="0.125 0.038 0.016" group="3" contype="2" conaffinity="1" condim="3" friction="0.95 0.005 0.0001" material="col_vis" />
+      <geom name="col_base_front" type="box" pos="0.102 0 0.0103" size="0.023 0.078 0.016" group="3" contype="2" conaffinity="1" condim="3" friction="0.95 0.005 0.0001" material="col_vis" />
+      <geom name="col_base_rear" type="box" pos="-0.102 0 0.0103" size="0.023 0.078 0.016" group="3" contype="2" conaffinity="1" condim="3" friction="0.95 0.005 0.0001" material="col_vis" />
+      <body name="shoulder_FR" pos="0.0579 -0.056238 0.0103" quat="0.7071067812 0 0.7071067812 0">
+        <joint name="shoulder_FR_joint" type="hinge" pos="0 0 0" axis="0 0 1" range="-0.2618 0.2618" limited="true" />
+        <inertial pos="-6.4368761e-08 -0.0074670114 0.02690155" mass="0.060902897" fullinertia="1.9391811e-05 1.4319592e-05 9.1711611e-06 -1.9776231e-11 6.6243728e-12 3.5502802e-07" />
+        <geom name="shoulder_FR_visual" type="mesh" mesh="shoulder_FR" material="cad_gray" contype="0" conaffinity="0" group="1" />
+        <geom name="col_shoulder_FR" type="box" pos="0 -0.006 0.032" size="0.012 0.018 0.032" group="3" contype="2" conaffinity="1" condim="3" friction="0.95 0.005 0.0001" material="col_vis" />
+        <body name="thigh_FR" pos="0 -0.032383 0.037238" quat="0.7071067812 0.7071067812 0 0">
+          <joint name="hip_FR_joint" type="hinge" pos="0 0 0" axis="0 0 -1" range="-1.2217 1.2217" limited="true" />
+          <inertial pos="0.067068913 -3.792483e-05 -0.016410376" mass="0.0308646" fullinertia="2.1961034e-05 5.4656554e-05 3.7479331e-05 -2.4438857e-09 1.3261777e-05 6.5046143e-10" />
+          <geom name="thigh_FR_visual" type="mesh" mesh="thigh_FR" material="cad_gray" contype="0" conaffinity="0" group="1" />
+          <geom name="col_thigh_FR" type="capsule" fromto="0.005 0 0 0.100 0 -0.015" size="0.016" group="3" contype="2" conaffinity="1" condim="3" friction="0.95 0.005 0.0001" material="col_vis" />
+          <body name="lower_leg_FR" pos="0.099962 -3.7973e-05 0.007779" quat="1 0 0 0">
+            <joint name="knee_FR_joint" type="hinge" pos="0 0 0" axis="0 0 -1" range="-2.1817 2.1817" limited="true" />
+            <inertial pos="0.031257605 -0.00014532471 -0.023635112" mass="0.0876952" fullinertia="1.7322884e-05 0.00015196342 0.00014362845 9.3324822e-07 -1.7365077e-05 1.1782614e-07" />
+            <geom name="lower_leg_FR_visual" type="mesh" mesh="lower_leg_FR" material="cad_gray" contype="0" conaffinity="0" group="1" />
+            <geom name="col_lower_leg_FR_shin" type="capsule" fromto="0.005 0 -0.024 0.095 0 -0.016" size="0.015" group="3" contype="2" conaffinity="1" condim="3" friction="0.95 0.005 0.0001" material="col_vis" />
+            <geom name="foot_FR" type="sphere" pos="0.1034 0 -0.01428" size="0.015" group="3" contype="2" conaffinity="1" condim="3" friction="0.95 0.005 0.0001" material="col_vis" />
+          </body>
+        </body>
+      </body>
+      <body name="shoulder_FL" pos="0.0579 0.056238 0.0103" quat="0.7071067812 0 0.7071067812 0">
+        <joint name="shoulder_FL_joint" type="hinge" pos="0 0 0" axis="0 0 1" range="-0.2618 0.2618" limited="true" />
+        <inertial pos="5.4219684e-08 0.0074670078 0.02690155" mass="0.060902897" fullinertia="1.9391813e-05 1.4319593e-05 9.1711643e-06 -2.4207972e-11 1.1516646e-11 -3.5502997e-07" />
+        <geom name="shoulder_FL_visual" type="mesh" mesh="shoulder_FL" material="cad_gray" contype="0" conaffinity="0" group="1" />
+        <geom name="col_shoulder_FL" type="box" pos="0 0.006 0.032" size="0.012 0.018 0.032" group="3" contype="2" conaffinity="1" condim="3" friction="0.95 0.005 0.0001" material="col_vis" />
+        <body name="thigh_FL" pos="0 0.032383 0.0372" quat="0.7071067812 -0.7071067812 0 0">
+          <joint name="hip_FL_joint" type="hinge" pos="0 0 0" axis="0 0 1" range="-1.2217 1.2217" limited="true" />
+          <inertial pos="0.067068898 -1.4036199e-08 -0.016409179" mass="0.030864626" fullinertia="2.1958478e-05 5.465401e-05 3.7479345e-05 -2.4201525e-09 1.3260554e-05 6.7169318e-10" />
+          <geom name="thigh_FL_visual" type="mesh" mesh="thigh_FL" material="cad_silver" contype="0" conaffinity="0" group="1" />
+          <geom name="col_thigh_FL" type="capsule" fromto="0.005 0 0 0.100 0 -0.015" size="0.016" group="3" contype="2" conaffinity="1" condim="3" friction="0.95 0.005 0.0001" material="col_vis" />
+          <body name="lower_leg_FL" pos="0.099962 0 0.007779" quat="1 0 0 0">
+            <joint name="knee_FL_joint" type="hinge" pos="0 0 0" axis="0 0 1" range="-2.1817 2.1817" limited="true" />
+            <inertial pos="0.031257597 0.00014532864 -0.023635075" mass="0.087695187" fullinertia="1.7322947e-05 0.00015196343 0.00014362841 -9.3337115e-07 -1.736533e-05 -1.178694e-07" />
+            <geom name="lower_leg_FL_visual" type="mesh" mesh="lower_leg_FL" material="cad_gray" contype="0" conaffinity="0" group="1" />
+            <geom name="col_lower_leg_FL_shin" type="capsule" fromto="0.005 0 -0.024 0.095 0 -0.016" size="0.015" group="3" contype="2" conaffinity="1" condim="3" friction="0.95 0.005 0.0001" material="col_vis" />
+            <geom name="foot_FL" type="sphere" pos="0.1034 0 -0.01428" size="0.015" group="3" contype="2" conaffinity="1" condim="3" friction="0.95 0.005 0.0001" material="col_vis" />
+          </body>
+        </body>
+      </body>
+      <body name="shoulder_BR" pos="-0.0579 -0.056238 0.0103" quat="7.312301077e-14 -0.7071067812 7.312301077e-14 0.7071067812">
+        <joint name="shoulder_BR_joint" type="hinge" pos="0 0 0" axis="0 0 -1" range="-0.2618 0.2618" limited="true" />
+        <inertial pos="4.0449967e-08 0.0074670556 0.02690155" mass="0.060902897" fullinertia="1.939177e-05 1.4319592e-05 9.1711206e-06 -2.2253541e-11 8.3738943e-12 -3.5504079e-07" />
+        <geom name="shoulder_BR_visual" type="mesh" mesh="shoulder_BR" material="cad_silver" contype="0" conaffinity="0" group="1" />
+        <geom name="col_shoulder_BR" type="box" pos="0 0.006 0.032" size="0.012 0.018 0.032" group="3" contype="2" conaffinity="1" condim="3" friction="0.95 0.005 0.0001" material="col_vis" />
+        <body name="thigh_BR" pos="0 0.032383 0.037238" quat="0.7071067812 -0.7071067812 0 0">
+          <joint name="hip_BR_joint" type="hinge" pos="0 0 0" axis="0 0 -1" range="-1.2217 1.2217" limited="true" />
+          <inertial pos="0.067068847 3.7955657e-05 -0.016410377" mass="0.030864604" fullinertia="2.1961036e-05 5.4656555e-05 3.7479331e-05 -2.4439814e-09 1.3261776e-05 6.5041941e-10" />
+          <geom name="thigh_BR_visual" type="mesh" mesh="thigh_BR" material="cad_silver" contype="0" conaffinity="0" group="1" />
+          <geom name="col_thigh_BR" type="capsule" fromto="0.005 0 0 0.100 0 -0.015" size="0.016" group="3" contype="2" conaffinity="1" condim="3" friction="0.95 0.005 0.0001" material="col_vis" />
+          <body name="lower_leg_BR" pos="0.099962 3.7908e-05 0.007779" quat="1 0 0 0">
+            <joint name="knee_BR_joint" type="hinge" pos="0 0 0" axis="0 0 -1" range="-2.1817 2.1817" limited="true" />
+            <inertial pos="0.031257605 -0.00014532471 -0.023635112" mass="0.0876952" fullinertia="1.7322884e-05 0.00015196342 0.00014362845 9.3324822e-07 -1.7365077e-05 1.1782614e-07" />
+            <geom name="lower_leg_BR_visual" type="mesh" mesh="lower_leg_BR" material="cad_gray" contype="0" conaffinity="0" group="1" />
+            <geom name="col_lower_leg_BR_shin" type="capsule" fromto="0.005 0 -0.024 0.095 0 -0.016" size="0.015" group="3" contype="2" conaffinity="1" condim="3" friction="0.95 0.005 0.0001" material="col_vis" />
+            <geom name="foot_BR" type="sphere" pos="0.1034 0 -0.01428" size="0.015" group="3" contype="2" conaffinity="1" condim="3" friction="0.95 0.005 0.0001" material="col_vis" />
+          </body>
+        </body>
+      </body>
+      <body name="shoulder_BL" pos="-0.0579 0.056238 0.0103" quat="7.312301077e-14 -0.7071067812 7.312301077e-14 0.7071067812">
+        <joint name="shoulder_BL_joint" type="hinge" pos="0 0 0" axis="0 0 -1" range="-0.2618 0.2618" limited="true" />
+        <inertial pos="2.5344605e-07 -0.0074670181 0.02689782" mass="0.060902897" fullinertia="1.9373989e-05 1.4301781e-05 9.1711565e-06 -1.6543909e-10 -7.3670273e-10 3.5675976e-07" />
+        <geom name="shoulder_BL_visual" type="mesh" mesh="shoulder_BL" material="cad_gray" contype="0" conaffinity="0" group="1" />
+        <geom name="col_shoulder_BL" type="box" pos="0 -0.006 0.032" size="0.012 0.018 0.032" group="3" contype="2" conaffinity="1" condim="3" friction="0.95 0.005 0.0001" material="col_vis" />
+        <body name="thigh_BL" pos="0 -0.032383 0.037238" quat="0.7071067812 0.7071067812 0 0">
+          <joint name="hip_BL_joint" type="hinge" pos="0 0 0" axis="0 0 1" range="-1.2217 1.2217" limited="true" />
+          <inertial pos="0.067067845 -3.7961288e-05 -0.016410105" mass="0.030863553" fullinertia="2.1957667e-05 5.4652178e-05 3.7478234e-05 -2.4156048e-09 1.326145e-05 6.7719185e-10" />
+          <geom name="thigh_BL_visual" type="mesh" mesh="thigh_BL" material="cad_silver" contype="0" conaffinity="0" group="1" />
+          <geom name="col_thigh_BL" type="capsule" fromto="0.005 0 0 0.100 0 -0.015" size="0.016" group="3" contype="2" conaffinity="1" condim="3" friction="0.95 0.005 0.0001" material="col_vis" />
+          <body name="lower_leg_BL" pos="0.099962 -3.7973e-05 0.007779" quat="1 0 0 0">
+            <joint name="knee_BL_joint" type="hinge" pos="0 0 0" axis="0 0 1" range="-2.1817 2.1817" limited="true" />
+            <inertial pos="0.031257597 0.00014532864 -0.023635075" mass="0.087695187" fullinertia="1.7322947e-05 0.00015196343 0.00014362841 -9.3337115e-07 -1.736533e-05 -1.1786939e-07" />
+            <geom name="lower_leg_BL_visual" type="mesh" mesh="lower_leg_BL" material="cad_gray" contype="0" conaffinity="0" group="1" />
+            <geom name="col_lower_leg_BL_shin" type="capsule" fromto="0.005 0 -0.024 0.095 0 -0.016" size="0.015" group="3" contype="2" conaffinity="1" condim="3" friction="0.95 0.005 0.0001" material="col_vis" />
+            <geom name="foot_BL" type="sphere" pos="0.1034 0 -0.01428" size="0.015" group="3" contype="2" conaffinity="1" condim="3" friction="0.95 0.005 0.0001" material="col_vis" />
+          </body>
+        </body>
+      </body>
+    </body>
+  </worldbody>
+  <actuator>
+    <position name="act_shoulder_FR_joint" joint="shoulder_FR_joint" ctrlrange="-0.2618 0.2618" kp="19.0" kv="1.10" />
+    <position name="act_hip_FR_joint" joint="hip_FR_joint" ctrlrange="-1.2217 1.2217" />
+    <position name="act_knee_FR_joint" joint="knee_FR_joint" ctrlrange="-2.1817 2.1817" />
+    <position name="act_shoulder_FL_joint" joint="shoulder_FL_joint" ctrlrange="-0.2618 0.2618" kp="19.0" kv="1.10" />
+    <position name="act_hip_FL_joint" joint="hip_FL_joint" ctrlrange="-1.2217 1.2217" />
+    <position name="act_knee_FL_joint" joint="knee_FL_joint" ctrlrange="-2.1817 2.1817" />
+    <position name="act_shoulder_BR_joint" joint="shoulder_BR_joint" ctrlrange="-0.2618 0.2618" kp="19.0" kv="1.10" />
+    <position name="act_hip_BR_joint" joint="hip_BR_joint" ctrlrange="-1.2217 1.2217" />
+    <position name="act_knee_BR_joint" joint="knee_BR_joint" ctrlrange="-2.1817 2.1817" />
+    <position name="act_shoulder_BL_joint" joint="shoulder_BL_joint" ctrlrange="-0.2618 0.2618" kp="19.0" kv="1.10" />
+    <position name="act_hip_BL_joint" joint="hip_BL_joint" ctrlrange="-1.2217 1.2217" />
+    <position name="act_knee_BL_joint" joint="knee_BL_joint" ctrlrange="-2.1817 2.1817" />
+  </actuator>
+  <sensor>
+    <gyro name="imu_gyro" site="imu_site" />
+    <accelerometer name="imu_acc" site="imu_site" />
+  </sensor>
+  <keyframe>
+    <key name="home" qpos="0 0 0.1841239028 1 0 0 0 -0.065 0.565 -0.9574 0.065 0.565 -0.9574 -0.065 0.5716 -0.9282 0.065 0.5716 -0.9282" ctrl="-0.065 0.565 -0.9574 0.065 0.565 -0.9574 -0.065 0.5716 -0.9282 0.065 0.5716 -0.9282" />
+  </keyframe>
+</mujoco>

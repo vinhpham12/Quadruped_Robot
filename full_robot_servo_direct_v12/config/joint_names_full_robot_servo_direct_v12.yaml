@@ -1,1 +1,1 @@
-controller_joint_names: ['', ' shoulder_FR_joint', ' hip_FR_joint', ' knee_FR_joint', 'shoulder_FL_joint', 'hip_FL_joint', 'knee_FL_joint', 'shoulder_BR_joint', 'hip_BR_joint', 'knee_BR_joint', 'shoulder_BL_joint', 'hip_BL_joint', 'knee_BL_joint', ]
+controller_joint_names: ['shoulder_FR_joint', 'hip_FR_joint', 'knee_FR_joint', 'shoulder_FL_joint', 'hip_FL_joint', 'knee_FL_joint', 'shoulder_BR_joint', 'hip_BR_joint', 'knee_BR_joint', 'shoulder_BL_joint', 'hip_BL_joint', 'knee_BL_joint']
