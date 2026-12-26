@@ -558,6 +558,207 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:LED"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "LED"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Light emitting diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Pins" "1=K 2=A"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "LED diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "LED* LED_SMD:* LED_THT:*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "LED_0_1"
+				(polyline
+					(pts
+						(xy -3.048 -0.762) (xy -4.572 -2.286) (xy -3.81 -2.286) (xy -4.572 -2.286) (xy -4.572 -1.524)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.778 -0.762) (xy -3.302 -2.286) (xy -2.54 -2.286) (xy -3.302 -2.286) (xy -3.302 -1.524)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 0) (xy 1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -1.27) (xy -1.27 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -1.27) (xy 1.27 1.27) (xy -1.27 0) (xy 1.27 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "LED_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:R"
 			(pin_numbers
 				(hide yes)
@@ -2132,6 +2333,17 @@
 		)
 		(uuid "4a15e7b0-a988-4909-9d01-1846bd979324")
 	)
+	(text "PWM1 (LED0, pre-120R):\n470R + LED_0603 (~6.4mA peak)"
+		(exclude_from_sim no)
+		(at 170.18 69.85 0)
+		(effects
+			(font
+				(size 0.95 0.95)
+			)
+			(justify left)
+		)
+		(uuid "5717f8d3-0efb-451f-b7a4-e64ecd26ce79")
+	)
 	(text "PCA9685 A5..A0 tied to GND (7-bit I2C addr = 0x40). ~OE pulled to GND via 10k."
 		(exclude_from_sim no)
 		(at 17.78 165.1 0)
@@ -2249,6 +2461,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a8d8b582-efb9-44d9-8f90-511fbfeedd21")
+	)
+	(junction
+		(at 157.48 86.36)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "be488ecf-e7b6-474a-808e-e5414ab160e3")
 	)
 	(junction
 		(at 111.76 121.92)
@@ -2616,6 +2834,16 @@
 	)
 	(wire
 		(pts
+			(xy 180.34 78.74) (xy 182.88 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1fd1c6b7-9c1e-4957-b02c-d18b286aa232")
+	)
+	(wire
+		(pts
 			(xy 378.46 96.52) (xy 365.76 96.52)
 		)
 		(stroke
@@ -2633,6 +2861,16 @@
 			(type default)
 		)
 		(uuid "2153da04-f4ba-46f2-a858-f16c7c1f9802")
+	)
+	(wire
+		(pts
+			(xy 157.48 86.36) (xy 157.48 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2171332f-4f23-41e0-ac04-5a88ad0d3b2c")
 	)
 	(wire
 		(pts
@@ -2723,6 +2961,16 @@
 			(type default)
 		)
 		(uuid "2dbab288-26b8-492b-aafe-c162fddb8f18")
+	)
+	(wire
+		(pts
+			(xy 194.31 78.74) (xy 194.31 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2e42342c-6835-47e0-93db-eca5df554681")
 	)
 	(wire
 		(pts
@@ -3296,7 +3544,7 @@
 	)
 	(wire
 		(pts
-			(xy 161.29 86.36) (xy 154.94 86.36)
+			(xy 157.48 86.36) (xy 154.94 86.36)
 		)
 		(stroke
 			(width 0)
@@ -3666,6 +3914,16 @@
 	)
 	(wire
 		(pts
+			(xy 157.48 78.74) (xy 172.72 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "971c39ca-d875-42e4-9c31-2a6ec7ea8b03")
+	)
+	(wire
+		(pts
 			(xy 168.91 86.36) (xy 179.07 86.36)
 		)
 		(stroke
@@ -3693,6 +3951,16 @@
 			(type default)
 		)
 		(uuid "9dac67f1-cdb5-4372-bdc1-a2b33f02a962")
+	)
+	(wire
+		(pts
+			(xy 190.5 78.74) (xy 194.31 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9e62efea-111a-49fb-a98d-eb7d4213e696")
 	)
 	(wire
 		(pts
@@ -4273,6 +4541,16 @@
 			(type default)
 		)
 		(uuid "dab94191-acaf-4c2a-97af-4c25e1311e21")
+	)
+	(wire
+		(pts
+			(xy 161.29 86.36) (xy 157.48 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dbe70ecc-0d8d-43d3-8518-e364cd8a539e")
 	)
 	(wire
 		(pts
@@ -8207,6 +8485,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 176.53 78.74 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "51490b53-0d78-4318-929a-9ee0de9f064b")
+		(property "Reference" "R144"
+			(at 176.53 75.565 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "470"
+			(at 176.53 81.915 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 176.53 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 176.53 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 176.53 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7b0de9aa-327b-461f-a320-2e1ecee494dc")
+		)
+		(pin "2"
+			(uuid "12685adc-b14a-49dd-b4a1-03402109d853")
+		)
+		(instances
+			(project "servo_driver"
+				(path "/f5591cb1-472a-4c37-b4fb-085735ddb25b/17fa48e9-3743-420b-b1a0-14c8373827ee"
+					(reference "R144")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector_Generic:Conn_01x04")
 		(at 289.56 144.78 0)
 		(unit 1)
@@ -9672,6 +10029,83 @@
 			(project "servo_driver"
 				(path "/f5591cb1-472a-4c37-b4fb-085735ddb25b/17fa48e9-3743-420b-b1a0-14c8373827ee"
 					(reference "J29")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 194.31 82.55 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7f61e359-64ac-4aa4-bc1b-a74ee31b99f3")
+		(property "Reference" "#PWR4042"
+			(at 196.85 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 194.31 86.11 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 194.31 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 194.31 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 194.31 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ddf113ba-25fa-46d7-a47b-d1cba6edeb1d")
+		)
+		(instances
+			(project "servo_driver"
+				(path "/f5591cb1-472a-4c37-b4fb-085735ddb25b/17fa48e9-3743-420b-b1a0-14c8373827ee"
+					(reference "#PWR4042")
 					(unit 1)
 				)
 			)
@@ -11509,6 +11943,96 @@
 			(project "servo_driver"
 				(path "/f5591cb1-472a-4c37-b4fb-085735ddb25b/17fa48e9-3743-420b-b1a0-14c8373827ee"
 					(reference "#PWR4026")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED")
+		(at 186.69 78.74 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "db2ee66e-5032-464d-81ae-815a23520334")
+		(property "Reference" "D45"
+			(at 186.69 75.565 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "LED_PWM"
+			(at 186.69 81.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
+			(at 186.69 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 186.69 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 186.69 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 186.69 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bb3814f4-a06a-4ea4-addd-ec32bdcaf155")
+		)
+		(pin "2"
+			(uuid "ce014d7d-100b-4bb4-ad37-315a82dab9e6")
+		)
+		(instances
+			(project "servo_driver"
+				(path "/f5591cb1-472a-4c37-b4fb-085735ddb25b/17fa48e9-3743-420b-b1a0-14c8373827ee"
+					(reference "D45")
 					(unit 1)
 				)
 			)

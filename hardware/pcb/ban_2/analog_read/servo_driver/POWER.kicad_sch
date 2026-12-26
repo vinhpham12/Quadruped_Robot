@@ -5485,7 +5485,7 @@
 		(uuid "4fc37945-d8cc-4582-8bb4-798b4be7d01e")
 	)
 	(junction
-		(at 273.05 83.82)
+		(at 271.78 83.82)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "575f52d6-b538-477b-80b1-929216943d55")
@@ -5908,7 +5908,7 @@
 	)
 	(wire
 		(pts
-			(xy 273.05 80.01) (xy 273.05 83.82)
+			(xy 271.78 80.01) (xy 271.78 83.82)
 		)
 		(stroke
 			(width 0)
@@ -6005,16 +6005,6 @@
 			(type default)
 		)
 		(uuid "0d692fb7-7b3c-42fe-b97d-a3afed7e9900")
-	)
-	(wire
-		(pts
-			(xy 273.05 83.82) (xy 283.21 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0fbcfad5-57a9-4bab-8af2-f5c97aeaf59f")
 	)
 	(wire
 		(pts
@@ -6918,7 +6908,7 @@
 	)
 	(wire
 		(pts
-			(xy 265.43 83.82) (xy 273.05 83.82)
+			(xy 265.43 83.82) (xy 283.21 83.82)
 		)
 		(stroke
 			(width 0)
@@ -7758,16 +7748,6 @@
 	)
 	(wire
 		(pts
-			(xy 271.78 68.58) (xy 273.05 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ad768ae1-48bd-40ea-bfb8-87bc22958df5")
-	)
-	(wire
-		(pts
 			(xy 198.12 220.98) (xy 210.82 220.98)
 		)
 		(stroke
@@ -7978,7 +7958,7 @@
 	)
 	(wire
 		(pts
-			(xy 273.05 68.58) (xy 273.05 72.39)
+			(xy 271.78 68.58) (xy 271.78 72.39)
 		)
 		(stroke
 			(width 0)
@@ -9190,7 +9170,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 273.05 76.2 0)
+		(at 271.78 76.2 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9200,7 +9180,7 @@
 		(dnp no)
 		(uuid "004a0573-8f12-456d-bd77-6df29284fa33")
 		(property "Reference" "R133"
-			(at 275.59 74.93 0)
+			(at 274.32 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9211,7 +9191,7 @@
 			)
 		)
 		(property "Value" "52.3k"
-			(at 275.59 77.47 0)
+			(at 274.32 77.47 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9222,7 +9202,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 273.05 76.2 0)
+			(at 271.78 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9233,7 +9213,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 273.05 76.2 0)
+			(at 271.78 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9244,7 +9224,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 273.05 76.2 0)
+			(at 271.78 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9255,7 +9235,7 @@
 			)
 		)
 		(property "MPN" "RT0603DRE0752K3L"
-			(at 273.05 76.2 0)
+			(at 271.78 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9266,7 +9246,7 @@
 			)
 		)
 		(property "Tolerance" "0.5%"
-			(at 273.05 76.2 0)
+			(at 271.78 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18235,7 +18215,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_2512_6332Metric"
+		(property "Footprint" "Quadruped_Power:Vishay_WSLP2512_1mR-4p9mR"
 			(at 283.21 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -18246,7 +18226,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.vishay.com/docs/30122/wslp.pdf#page=2"
 			(at 283.21 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -18257,7 +18237,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "3 milliohm, 3 W, 1%, high-side shunt"
 			(at 283.21 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -18265,6 +18245,17 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "WSLP25123L000FEA"
+			(at 283.21 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.12 1.12)
 				)
 			)
 		)
