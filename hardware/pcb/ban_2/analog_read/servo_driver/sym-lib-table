@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "Quadruped_Power") (type "KiCad") (uri "${KIPRJMOD}/Quadruped_Power.kicad_sym") (options "") (descr "Quadruped power components"))
+)

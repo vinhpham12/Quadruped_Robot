@@ -2098,7 +2098,7 @@
 		)
 		(uuid "41ae6d01-b882-41e9-928f-c78234be2e7b")
 	)
-	(text "2. SERVO RAIL (+6.8V) BULK & DECOUPLING CAPACITORS"
+	(text "2. SERVO RAIL (+6.0V) BULK & DECOUPLING CAPACITORS"
 		(exclude_from_sim no)
 		(at 17.78 189.23 0)
 		(effects
@@ -2121,7 +2121,7 @@
 		)
 		(uuid "399cb762-dc86-46ae-9ecf-91f9f6409c03")
 	)
-	(text "Pinout: 1=VCC (+6.8V / +5V), 2=GND, 3=PWM1..16, 4=SERVO_FB1..16 -> analog_reader"
+	(text "Pinout: 1=VCC (+6.0V / +5V), 2=GND, 3=PWM1..16, 4=SERVO_FB1..16 -> analog_reader"
 		(exclude_from_sim no)
 		(at 220.98 29.21 0)
 		(effects
@@ -2143,7 +2143,7 @@
 		)
 		(uuid "8c012439-bda7-41e3-b477-8e5e80e4b461")
 	)
-	(text "3. 16x SERVO HEADERS (12x LEG SERVO @ +6.8V + 4x AUX @ +5V, JST-XH 4P)"
+	(text "3. 16x SERVO HEADERS (12x LEG SERVO @ +6.0V + 4x AUX @ +5V, JST-XH 4P)"
 		(exclude_from_sim no)
 		(at 220.98 24.13 0)
 		(effects
@@ -4824,7 +4824,7 @@
 		)
 		(uuid "fa8609df-a983-4be8-a2e3-fb4afd39a2a4")
 	)
-	(global_label "+6.8V"
+	(global_label "+6.0V"
 		(shape input)
 		(at 43.18 208.28 180)
 		(effects
@@ -4846,7 +4846,7 @@
 			)
 		)
 	)
-	(global_label "+6.8V"
+	(global_label "+6.0V"
 		(shape input)
 		(at 368.3 35.56 180)
 		(effects
@@ -4890,7 +4890,7 @@
 			)
 		)
 	)
-	(global_label "+6.8V"
+	(global_label "+6.0V"
 		(shape input)
 		(at 274.32 162.56 180)
 		(effects
@@ -4978,7 +4978,7 @@
 			)
 		)
 	)
-	(global_label "+6.8V"
+	(global_label "+6.0V"
 		(shape input)
 		(at 368.3 86.36 180)
 		(effects
@@ -5000,7 +5000,7 @@
 			)
 		)
 	)
-	(global_label "+6.8V"
+	(global_label "+6.0V"
 		(shape input)
 		(at 368.3 60.96 180)
 		(effects
@@ -5132,7 +5132,7 @@
 			)
 		)
 	)
-	(global_label "+6.8V"
+	(global_label "+6.0V"
 		(shape input)
 		(at 274.32 213.36 180)
 		(effects
@@ -5176,7 +5176,7 @@
 			)
 		)
 	)
-	(global_label "+6.8V"
+	(global_label "+6.0V"
 		(shape input)
 		(at 274.32 137.16 180)
 		(effects
@@ -5198,7 +5198,7 @@
 			)
 		)
 	)
-	(global_label "+6.8V"
+	(global_label "+6.0V"
 		(shape input)
 		(at 274.32 86.36 180)
 		(effects
@@ -5220,7 +5220,7 @@
 			)
 		)
 	)
-	(global_label "+6.8V"
+	(global_label "+6.0V"
 		(shape input)
 		(at 368.3 111.76 180)
 		(effects
@@ -5286,7 +5286,7 @@
 			)
 		)
 	)
-	(global_label "+6.8V"
+	(global_label "+6.0V"
 		(shape input)
 		(at 274.32 187.96 180)
 		(effects
@@ -5352,7 +5352,7 @@
 			)
 		)
 	)
-	(global_label "+6.8V"
+	(global_label "+6.0V"
 		(shape input)
 		(at 274.32 60.96 180)
 		(effects
@@ -5396,7 +5396,7 @@
 			)
 		)
 	)
-	(global_label "+6.8V"
+	(global_label "+6.0V"
 		(shape input)
 		(at 274.32 35.56 180)
 		(effects
@@ -5462,7 +5462,7 @@
 			)
 		)
 	)
-	(global_label "+6.8V"
+	(global_label "+6.0V"
 		(shape input)
 		(at 274.32 111.76 180)
 		(effects
@@ -6565,7 +6565,7 @@
 				)
 			)
 		)
-		(property "Value" "+3.3V"
+		(property "Value" "+3.3V_TFT"
 			(at 58.42 49.53 0)
 			(show_name no)
 			(do_not_autoplace no)

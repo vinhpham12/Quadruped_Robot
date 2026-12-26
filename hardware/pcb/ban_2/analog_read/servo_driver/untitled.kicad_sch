@@ -1402,7 +1402,7 @@
 		)
 		(uuid "1e5c0143-5b38-4083-a12c-a377edcaeb30")
 	)
-	(text "Unused U5B channel configured as unity-gain follower to GND. U5C powered from +3.3V with local 100nF bypass."
+	(text "Unused U5B channel configured as unity-gain follower to GND. U5C powered from +3.3V_TFT with local 100nF bypass."
 		(exclude_from_sim no)
 		(at 190.5 215.9 0)
 		(effects
@@ -3603,7 +3603,7 @@
 				)
 			)
 		)
-		(property "Value" "+3.3V"
+		(property "Value" "+3.3V_TFT"
 			(at 248.92 87.63 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4235,7 +4235,7 @@
 				)
 			)
 		)
-		(property "Value" "+3.3V"
+		(property "Value" "+3.3V_TFT"
 			(at 317.5 153.67 0)
 			(show_name no)
 			(do_not_autoplace no)
